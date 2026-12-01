@@ -59,7 +59,12 @@ Or from a terminal with the [GitHub CLI](https://cli.github.com/):
 ```sh
 gh workflow run publish.yml --ref main
 gh workflow run publish.yml --ref main -f accept_drop=true   # after events were really removed
+gh workflow run publish.yml --ref main -f test_failure=true  # test: fail on purpose, open the issue
 ```
+
+*Test: make this run fail on purpose* (`test_failure`) reads the website as usual, then stops
+where the guardrail would, so you can see that nothing is published and the failure issue
+appears. Close the issue afterwards.
 
 On a pull request the workflow runs too, but only builds and decides; it never publishes,
 commits or opens issues.
