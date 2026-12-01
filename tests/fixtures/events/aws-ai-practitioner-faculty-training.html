@@ -1,0 +1,574 @@
+<!DOCTYPE html><!-- Last Published: Tue Dec 01 2026 18:52:50 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.naaic.ai" data-wf-page="6845fdc2a043f0543228bfb9" data-wf-site="68349e4efae79478285634ff" lang="en" data-wf-collection="6845fdc2a043f0543228bfb5" data-wf-item-slug="aws-ai-practitioner-faculty-training"><head><meta charset="utf-8"/><link href="https://cdn.prod.website-files.com" rel="preconnect" crossorigin="anonymous"/><title>NAAIC</title><meta content="width=device-width, initial-scale=1" name="viewport"/><link href="https://cdn.prod.website-files.com/68349e4efae79478285634ff/css/naaic-addacb.webflow.shared.3120b9708.min.css" rel="stylesheet" type="text/css" integrity="sha384-MSC5cIjauX3zLjsyMeiY24ECiqnAmVzb4MLneXejZVCagxRw9jH6zB98o2hhFz7j" crossorigin="anonymous"/><script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script><link href="https://cdn.prod.website-files.com/68349e4efae79478285634ff/689ead8b6326594eaf1d2969_naaic%20icon_naaic_favicon.png" rel="shortcut icon" type="image/x-icon"/><link href="https://cdn.prod.website-files.com/68349e4efae79478285634ff/689eadc5d72fb66712872644_naaic%20icon_naaic_webclip.png" rel="apple-touch-icon"/><script src="https://www.google.com/recaptcha/api.js" type="text/javascript"></script><!-- NAAIC CDN fallback v1 (2026-09-14). If a visitor's network blocks cdn.prod.website-files.com
+     (Cisco Umbrella incident), every failed stylesheet, script and image is reloaded through
+     assets.naaic.ai, a relay of the same files on our own domain. Unaffected visitors: no-op. -->
+<script>
+(function(){
+  var CDN='https://cdn.prod.website-files.com/', RELAY='https://assets.naaic.ai/';
+  var swept=false, cssDone={};
+  function toRelay(u){ return u.split(CDN).join(RELAY); }
+  function isCdn(u){ return typeof u==='string' && u.indexOf(CDN)===0; }
+  function fixAttrs(el){
+    ['src','srcset','style','data-src','data-srcset'].forEach(function(a){
+      var v=el.getAttribute(a); if(v && v.indexOf(CDN)>-1) el.setAttribute(a,toRelay(v));
+    });
+  }
+  function fixCss(link){
+    var href=link.href; if(cssDone[href]) return; cssDone[href]=true;
+    // Fetch through the relay, verify the link's SRI hash (sha384) against the raw bytes,
+    // then inject as <style> with the CDN URLs inside the CSS (fonts, backgrounds) rewritten.
+    var integ=link.getAttribute('integrity')||'', want=integ.indexOf('sha384-')===0?integ.slice(7):'';
+    fetch(toRelay(href)).then(function(r){ return r.ok ? r.arrayBuffer() : null; }).then(function(buf){
+      if(!buf) return;
+      var inject=function(){
+        var s=document.createElement('style'); s.setAttribute('data-cdn-fallback','');
+        s.textContent=toRelay(new TextDecoder().decode(buf)); link.parentNode.insertBefore(s, link.nextSibling);
+      };
+      if(!want || !window.crypto || !crypto.subtle) return inject();
+      return crypto.subtle.digest('SHA-384', buf).then(function(h){
+        var got=btoa(String.fromCharCode.apply(null, new Uint8Array(h)));
+        if(got===want) inject();
+      });
+    }).catch(function(){});
+  }
+  function fixScript(old){
+    if(old.getAttribute('data-cdn-fallback')) return;
+    var s=document.createElement('script'); s.src=toRelay(old.src); s.async=false; s.setAttribute('data-cdn-fallback','');
+    old.parentNode.insertBefore(s, old.nextSibling);
+  }
+  function sweep(){
+    if(swept) return; swept=true;
+    var run=function(){
+      var all=document.querySelectorAll('img,source,video,[style*="website-files.com"],[data-src*="website-files.com"]');
+      for(var i=0;i<all.length;i++) fixAttrs(all[i]);
+    };
+    if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
+  }
+  window.addEventListener('error', function(e){
+    var el=e.target; if(!el || !el.tagName) return;
+    var t=el.tagName;
+    if(t==='LINK' && el.rel==='stylesheet' && isCdn(el.href)){ fixCss(el); sweep(); }
+    else if(t==='SCRIPT' && isCdn(el.src)){ fixScript(el); sweep(); }
+    else if(t==='IMG'||t==='SOURCE'||t==='VIDEO'){
+      var v=(el.getAttribute('src')||'')+(el.getAttribute('srcset')||'');
+      if(v.indexOf(CDN)>-1){ fixAttrs(el); if(el.parentNode&&el.parentNode.tagName==='PICTURE'){var ss=el.parentNode.querySelectorAll('source');for(var i=0;i<ss.length;i++)fixAttrs(ss[i]);} sweep(); }
+    }
+  }, true);
+  // Safety net: a CDN stylesheet that never produced a sheet was blocked, even if no error event reached us.
+  document.addEventListener('DOMContentLoaded', function(){
+    var links=document.querySelectorAll('link[rel="stylesheet"]');
+    for(var i=0;i<links.length;i++){ var l=links[i]; if(isCdn(l.href) && !l.sheet){ fixCss(l); sweep(); } }
+  });
+})();
+</script>
+
+<!-- Keep this css code to improve the font quality-->
+<script defer src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-cmsnest@1/cmsnest.js"></script>
+<style>
+  * {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -o-font-smoothing: antialiased;
+}
+</style>
+<script>
+  var o_options = {
+    domain: 'naaic.outseta.com',
+    load: 'auth,customForm,emailList,leadCapture,nocode,profile,support',
+    auth: {
+      authenticationCallbackUrl: window.location.href
+    },
+  }
+</script>
+
+<script src="https://cdn.outseta.com/outseta.min.js" data-options="o_options"></script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LE70LDRZTK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LE70LDRZTK');
+</script>
+
+<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="f707ecbb-e1fd-4d32-a160-2a20f4595039" type="text/javascript" async></script>
+
+<style>
+/* Core layout */
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+}
+
+/* Field spacing tighter and consistent */
+.subscribe-field {
+  width: 100%;
+}
+
+/* Labels align left */
+.subscribe-form .w-form-label {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-bottom: 6px;
+}
+
+/* Inputs fill available width */
+.subscribe-form .w-input.form_input {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Checkbox block */
+.form_checkbox-group {
+  margin-top: 6px;
+}
+
+.subscribe-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;        /* fixes “too tight” */
+  margin-top: 8px;  /* vertical rhythm */
+}
+
+/* Makes checkbox align with text nicely */
+.subscribe-check input[type="checkbox"] {
+  margin: 0;
+}
+
+/* Button alignment */
+.subscribe-actions {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start; /* left aligned */
+  margin-top: 6px;
+}
+
+/* Tablet: prevent horizontal layout breakage */
+@media (max-width: 991px) {
+  .subscribe-form {
+    gap: 10px;
+  }
+  .subscribe-actions .button {
+    width: 100%; /* optional: full-width button on tablet */
+  }
+}
+</style>
+
+<script id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/5e201f296e74242513ffdbedf/18f40b77cf21287d0e82138ff.js");</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4/dist/css/splide.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+<style>
+  .session-image {
+    height: 200px !important;
+    overflow: hidden !important;
+  }
+  .session-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+  .splide__slide {
+    height: auto !important;
+  }
+</style>
+<script>(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push.apply(w[g],Array.isArray(i)?i:[i]);})(window,['G-LE70LDRZTK'],'google_tags_first_party');</script><script async="" src="/xa5e8du3i6ydNjgzNDllNGVmYWU3OTQ3ODI4NTYzNGZm/K_iSPT3p2LAmoiJRRhdBFPwnIqQ"></script><script type="text/javascript">window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('set', 'developer_id.dZGVlNj', true);gtag('set', 'developer_id.dYWYxNW', true);gtag('js', new Date());gtag('config', 'G-LE70LDRZTK');</script></head><body><div data-animation="default" class="navbar11_component w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-nav" data-wf--navbar--variant="dark" data-easing2="ease" fs-scrolldisable-element="smart-nav" data-easing="ease" data-collapse="medium" data-w-id="9fabb354-1276-d054-790b-1230540675a4" role="banner" data-duration="400"><div class="navbar11_container w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd"><a href="/" class="navbar11_logo-link w-nav-brand"><img src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/68629f4289bced2dac750caf_naaic_logo_light.svg" loading="lazy" alt="" class="navbar1_logo-img w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd"/><img src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/68629f42f1c13b4c0781b90e_naaic_logo_dark.svg" loading="lazy" alt="" class="navbar1_logo-img w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd is-light"/><div class="navbar11_logo_mobile-container"><img src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/6862a4849469f6c76da8e94f_naaic_logo_light-mobile.svg" loading="lazy" alt="" class="navbar1_logo-img-mobile w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd"/><img src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/6862a48403768df3eb84b81c_naaic_logo_dark-mobile.svg" loading="lazy" alt="" class="navbar1_logo-img-mobile w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd is-light"/></div></a><nav role="navigation" class="navbar11_menu is-page-height-tablet w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-nav-menu"><div class="navbar11_menu-links w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd"><a href="/about" class="navbar11_link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-nav-link">About Us</a><div data-hover="true" data-delay="100" class="dropdown w-dropdown"><div class="dropdown-toggle navbar11_link is_dropdown w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-toggle"><a href="/academia" class="navbar11_link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-nav-link">Academia</a><div class="icon w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-icon-dropdown-toggle"></div></div><nav class="dropdown-list w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-list"><a href="/academia/faculty" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">Faculty</a><a href="/academia/colleges" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">Colleges</a><a href="/academia/high-schools" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">High Schools</a></nav></div><a href="/resources" class="navbar11_link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-nav-link">Resources</a><div data-hover="true" data-delay="100" class="dropdown w-dropdown"><div class="dropdown-toggle navbar11_link is_dropdown w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-toggle"><a href="/strategic-partners" class="navbar11_link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-nav-link">Partnerships</a><div class="icon w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-icon-dropdown-toggle"></div></div><nav class="dropdown-list w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-list"><a href="/strategic-partners/aws" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">AWS</a><a href="/strategic-partners/cisco" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">Cisco</a><a href="/strategic-partners/comptia" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">CompTIA</a><a href="/strategic-partners/dell-technologies" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">Dell Technologies</a><a href="/strategic-partners/ec-council" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">EC-Council</a><a href="/strategic-partners/google" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">Google</a><a href="/strategic-partners/ibm-skillsbuild" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">IBM SkillBuild</a><a href="/strategic-partners/intel" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">Intel</a><a href="/strategic-partners/lenovo" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">Lenovo</a><a href="/strategic-partners/microsoft" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">Microsoft</a><a href="/strategic-partners/openai" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">OpenAI</a><a href="/strategic-partners/oracle" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">Oracle</a><a href="/strategic-partners/sas" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">SAS</a></nav></div><div data-hover="true" data-delay="100" class="dropdown w-dropdown"><div class="dropdown-toggle navbar11_link is_dropdown w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-toggle"><a href="/upcoming-events" class="navbar11_link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-nav-link">Events</a><div class="icon w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-icon-dropdown-toggle"></div></div><nav class="dropdown-list w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-list"><a href="/upcoming-events" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">Upcoming Training</a><a href="/past-events" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">Past Events</a><a href="/naaic-ai-summit" class="navbar11_dropdown-link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-dropdown-link">NAAIC AI Summit</a></nav></div><a href="/news" class="navbar11_link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-nav-link">News</a><a href="/contact" class="navbar11_link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-nav-link">Contact</a><a data-widget-mode="login" data-o-auth="1" data-o-anonymous="1" data-mode="popup" href="#" class="navbar11_link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-inline-block"><div class="sign_in-icon w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43.81 43.81" fill="currentColor">
+	<path d="M21.9 0C9.83 0 0 9.83 0 21.9s9.83 21.9 21.9 21.9 21.9-9.83 21.9-21.9S33.98 0 21.9 0Zm0 9.76c2.93 0 5.3 2.72 5.3 6.07s-2.37 6.07-5.3 6.07-5.3-2.72-5.3-6.07 2.37-6.07 5.3-6.07Zm10.47 26.32c-1.49 1.2-5.05 3.49-10.46 3.49s-8.97-2.3-10.46-3.49c-.5-.4-.72-1.04-.58-1.65l1.17-5.28a4.12 4.12 0 0 1 4.03-3.23h11.69c1.93 0 3.61 1.34 4.03 3.23l1.17 5.28c.13.62-.09 1.25-.59 1.65Z"/>
+</svg></div></a><a href="#" data-o-authenticated="1" data-o-logout-link="1" data-o-logout-url="" class="navbar11_link w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd w-nav-link">Logout</a></div></nav><div class="navbar11_menu-button w-nav-button"><div class="menu-icon1"><div class="menu-icon1_line-top w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd"></div><div class="menu-icon1_line-middle w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd"><div class="menu-icon1_line-middle-inner"></div></div><div class="menu-icon1_line-bottom w-variant-52f60aaf-2729-e3c6-f2de-1dc0948107cd"></div></div></div></div></div><div class="page-wrapper"><div class="global-styles"><div class="style-overrides w-embed"><style>
+
+/* Ensure all elements inherit the color from its parent */
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-nav-brand,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-slider-arrow-left,
+.w-slider-arrow-right,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+/* Prevent all click and hover interaction with an element */
+.pointer-events-off {
+	pointer-events: none;
+}
+
+/* Enables all click and hover interaction with an element */
+.pointer-events-on {
+  pointer-events: auto;
+}
+
+/* Create a class of .div-square which maintains a 1:1 dimension of a div */
+.div-square::after {
+	content: "";
+	display: block;
+	padding-bottom: 100%;
+}
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+/* Remove default Webflow chevron from form select */
+select{
+  -webkit-appearance:none;
+}
+
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+/* Apply "..." at 100% width */
+.truncate-width { 
+		width: 100%; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+/* Removes native scrollbar */
+.no-scrollbar {
+    -ms-overflow-style: none;
+    overflow: -moz-scrollbars-none; 
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/* Firefox (uncomment to work in Firefox, although other properties will not work!)  */
+/** {
+  scrollbar-width: thin;
+  scrollbar-color: #024A4A #06BABA;
+}*/
+
+/* Chrome, Edge and Safari */
+*::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+*::-webkit-scrollbar-track {
+  border-radius: 6px;
+  background-color: #06BABA;
+}
+
+*::-webkit-scrollbar-track:hover {
+  background-color: #06BABA;
+}
+
+*::-webkit-scrollbar-track:active {
+  background-color: #06BABA;
+}
+
+*::-webkit-scrollbar-thumb {
+  border-radius: 5px;
+  background-color: #024A4A;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #024A4A;
+}
+
+*::-webkit-scrollbar-thumb:active {
+  background-color: #024A4A;
+}
+
+</style></div><div class="fonts w-embed"><style>@import url('https://fonts.googleapis.com/css?family=Inter:700')</style>
+<style>@import url('https://fonts.googleapis.com/css?family=Inter:400,500')</style></div><div class="color-schemes w-embed"><style>
+.color-scheme-1 {}
+
+  .color-scheme-2 {
+    --color-scheme-1--text: var(--color-scheme-2--text);
+    --color-scheme-1--background: var(--color-scheme-2--background);
+    --color-scheme-1--foreground: var(--color-scheme-2--foreground);
+    --color-scheme-1--border: var(--color-scheme-2--border);
+    --color-scheme-1--accent: var(--color-scheme-2--accent);
+  }
+
+
+  .color-scheme-3 {
+    --color-scheme-1--text: var(--color-scheme-3--text);
+    --color-scheme-1--background: var(--color-scheme-3--background);
+    --color-scheme-1--foreground: var(--color-scheme-3--foreground);
+    --color-scheme-1--border: var(--color-scheme-3--border);
+    --color-scheme-1--accent: var(--color-scheme-3--accent);
+  }
+
+  
+
+.w-slider-dot {
+  background-color: var(--color-scheme-1--text);
+  opacity: 0.20;
+}
+
+.w-slider-dot.w-active {
+  background-color: var(--color-scheme-1--text);
+  opacity: 1;
+}
+
+/* Override .w-slider-nav-invert styles */
+.w-slider-nav-invert .w-slider-dot {
+  background-color: var(--color-scheme-1--text) !important;
+  opacity: 0.20 !important;
+}
+
+.w-slider-nav-invert .w-slider-dot.w-active {
+  background-color: var(--color-scheme-1--text) !important;
+  opacity: 1 !important;
+}
+
+</style></div></div><div class="main-wrapper"><header class="section_header65 padding-global"><div class="blog-post-header2_component padding-section-large container-large"><div class="blog-post-header2_container"><div class="blog-post-header2_container-left"><a href="/upcoming-events" class="blog-post-header_back_link margin-bottom margin-small w-inline-block"><div class="blog-post-header_back_arrow"><img src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/6834a29fb5429fa41386b17f_chevron-down.svg" loading="lazy" alt="" class="image"/></div><div>&lt; All Events</div></a><h1 class="heading-style-h2">AWS AI Practitioner Faculty Training</h1><div class="multiple-day-div margin-top margin-tiny"><div>10/24, 10/31, 11/7 &amp; 11/14</div></div><div class="event_info_sub padding-top padding-xxsmall"><div class="date"><div class="icon-embed-xsmall w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 6V20C3 20.5304 3.21071 21.0391 3.58579 21.4142C3.96086 21.7893 4.46957 22 5 22H19C19.5304 22 20.0391 21.7893 20.4142 21.4142C20.7893 21.0391 21 20.5304 21 20V6C21 5.46957 20.7893 4.96086 20.4142 4.58579C20.0391 4.21071 19.5304 4 19 4H17V2H15V4H9V2H7V4H5C4.46957 4 3.96086 4.21071 3.58579 4.58579C3.21071 4.96086 3 5.46957 3 6ZM19 20H5V8H19V20Z" fill="currentColor"/>
+</svg></div><div>October 24, 2025</div></div><div class="time"><div class="icon-embed-xsmall w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+  <g transform="scale(0.274)">
+    <path d="M47.8,42v-25.1c0-2.3-1.8-4.1-4.1-4.1s-4.1,1.8-4.1,4.1v25.6c0,1.9.7,3.7,2.1,5l14,14c.8.8,1.8,1.2,2.9,1.2s2.1-.4,2.9-1.2c1.6-1.6,1.6-4.2,0-5.8l-13.7-13.7Z"/>
+    <path d="M74,13.5C65.9,5.4,55.2.9,43.8.9h0c-11.4,0-22.2,4.5-30.3,12.5C5.4,21.6.9,32.3.9,43.8s4.5,22.2,12.5,30.3c8.1,8.1,18.9,12.5,30.3,12.5s22.2-4.5,30.3-12.5c8.1-8.1,12.5-18.9,12.5-30.3,0-11.4-4.5-22.2-12.6-30.3ZM78.4,43.7c0,9.3-3.6,18-10.2,24.5-6.5,6.5-15.2,10.1-24.5,10.2-9.3,0-18-3.6-24.5-10.1-6.5-6.5-10.1-15.2-10.1-24.5s3.6-18,10.1-24.5c6.5-6.5,15.2-10.1,24.5-10.1s18,3.6,24.5,10.1c6.5,6.5,10.1,15.2,10.1,24.5Z"/>
+  </g>
+</svg></div><div>12:00 to 2:00 PM EST</div></div><div class="location"><div class="icon-embed-xsmall w-embed"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12 14C14.206 14 16 12.206 16 10C16 7.794 14.206 6 12 6C9.794 6 8 7.794 8 10C8 12.206 9.794 14 12 14ZM12 8C13.103 8 14 8.897 14 10C14 11.103 13.103 12 12 12C10.897 12 10 11.103 10 10C10 8.897 10.897 8 12 8Z"/>
+  <path d="M11.4201 21.814C11.5893 21.9349 11.7921 21.9998 12.0001 21.9998C12.2081 21.9998 12.4108 21.9349 12.5801 21.814C12.8841 21.599 20.0291 16.44 20.0001 10C20.0001 5.589 16.4111 2 12.0001 2C7.58909 2 4.00009 5.589 4.00009 9.995C3.97109 16.44 11.1161 21.599 11.4201 21.814ZM12.0001 4C15.3091 4 18.0001 6.691 18.0001 10.005C18.0211 14.443 13.6121 18.428 12.0001 19.735C10.3891 18.427 5.97909 14.441 6.00009 10C6.00009 6.691 8.69109 4 12.0001 4Z"/>
+</svg></div><div>Virtual</div></div></div><a href="https://forms.office.com/r/6hvZemFL7A" target="_blank" class="button is-secondary margin-top margin-small w-inline-block w-condition-invisible"><div class="w-condition-invisible">Register</div><div>Apply</div></a></div><div class="content29_content-wrapper container-large"><div class="text-rich-text padding-vertical padding-medium text-color-accent w-richtext"><h5>This comprehensive training program prepares community faculty members for the <a target="_blank" href="https://aws.amazon.com/certification/certified-ai-practitioner/">AWS Certified AI Practitioner</a> certification by covering essential AI/ML concepts and AWS implementation. The curriculum, divided into 4 sessions of 2 hours each, encompasses fundamental artificial intelligence, machine learning, and generative AI technologies, with emphasis on practical applications, use case identification, and responsible AI implementation. Participants will learn to evaluate AI solutions and integrate cloud-based AI services into educational contexts. AWS AI Practitioner certification exam vouchers will be available to all educators who successfully complete all training sessions.</h5></div><div class="text-rich-text padding-vertical padding-medium w-richtext"><p>‍<strong>Previous knowledge required</strong></p><p>Basic understanding of cloud computing and Machine Learning concepts. Familiarity with general IT concepts is beneficial, though no prior AWS or AI experience is required. </p><p>‍<strong>Intended audience </strong> </p><p>Faculty members from all disciplines interested in AI and cloud computing, particularly those looking to incorporate AWS cloud computing and AI services into their teaching. </p><p>‍<strong>Number of training sessions: </strong>4 sessions, 2 hours per session <strong> </strong> </p><p> <strong>Dates</strong> </p><ul role="list"><li>Session 1: October 24, 2025, 12 to 2 PM EST, online  </li></ul><ul role="list"><li>Session 2: October 31, 2025, 12 to 2 PM EST, online  </li></ul><ul role="list"><li>Session 3: November 7, 2025, 12 to 2 PM EST, online  </li></ul><ul role="list"><li>Session 4: November 14, 2025, 12 to 2 PM EST, online  </li></ul><p> <strong>Application </strong> </p><p>Approved applicants will receive a notification at least 3 weeks before the first training session.</p></div></div></div></div></header><div class="w-embed"><!-- Event pages only: let the title/date block stick while scrolling. overflow:hidden on .page-wrapper blocks position:sticky; clip looks the same but allows it. -->
+<style>.page-wrapper{overflow:hidden;overflow:clip}</style></div></div></div><footer data-w-id="405a21c6-c398-6e76-c50a-33c9e2ef01c4" class="padding-global padding-vertical padding-xxlarge"><div class="container-large padding-global"><a href="/" class="footer-home-link-wrap margin-bottom margin-small w-inline-block"><img src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/68349eea35bcff633ef8070a_relume-134070.png" loading="lazy" width="185" sizes="185px" alt="" srcset="https://cdn.prod.website-files.com/68349e4efae79478285634ff/68349eea35bcff633ef8070a_relume-134070-p-500.png 500w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/68349eea35bcff633ef8070a_relume-134070-p-800.png 800w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/68349eea35bcff633ef8070a_relume-134070-p-1080.png 1080w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/68349eea35bcff633ef8070a_relume-134070.png 2238w" class="footer2_logo"/></a><div class="w-layout-grid footer-grid margin-bottom margin-small"><div class="footer-content-left"><div class="margin-top"><div class="text-weight-semibold">Quick Links</div><div class="footer2_link-list"><a href="/academia" class="footer2_link">Academia</a><a href="/resources" class="footer2_link">Resources</a><a href="/strategic-partners" class="footer2_link">Partners</a><a href="/contact" class="footer2_link">Contact Us</a><a href="/about" class="footer2_link">About Us</a></div></div></div><div class="footer-content-left"><div class="margin-top"><div class="sponsors-container"><div class="text-size-small margin-bottom margin-tiny text-weight-semibold">Hosted by:</div><img src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/685b302d92c05e1b0e471e7b_MDC_logo-horiz.svg" loading="lazy" width="148" alt="" class="footer2_logo margin-bottom margin-small"/><div class="text-size-small text-weight-semibold">Sponsored by:</div><div class="logo-group"><a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2350120" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/685b30438d2e4f8a2e7dbffc_NSF_logo.png" loading="lazy" width="60" sizes="60px" alt="" srcset="https://cdn.prod.website-files.com/68349e4efae79478285634ff/685b30438d2e4f8a2e7dbffc_NSF_logo-p-500.png 500w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/685b30438d2e4f8a2e7dbffc_NSF_logo-p-800.png 800w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/685b30438d2e4f8a2e7dbffc_NSF_logo.png 1000w" class="footer2_logo"/></a><img src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/688bacc662a9f0db0768c68c_Google%20Logo%20(1).png" loading="lazy" width="59" sizes="59px" alt="" srcset="https://cdn.prod.website-files.com/68349e4efae79478285634ff/688bacc662a9f0db0768c68c_Google%20Logo%20(1)-p-500.png 500w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/688bacc662a9f0db0768c68c_Google%20Logo%20(1)-p-800.png 800w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/688bacc662a9f0db0768c68c_Google%20Logo%20(1)-p-1080.png 1080w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/688bacc662a9f0db0768c68c_Google%20Logo%20(1).png 2490w" class="footer2_logo"/><img src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/6850ba39d54663bf3a423e8d_purepng.com-microsoft-logologobrand-logoiconslogos-251519939132du80p.png" loading="lazy" width="95" sizes="(max-width: 479px) 28vw, 95px" alt="Microsoft" srcset="https://cdn.prod.website-files.com/68349e4efae79478285634ff/6850ba39d54663bf3a423e8d_purepng.com-microsoft-logologobrand-logoiconslogos-251519939132du80p-p-500.png 500w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/6850ba39d54663bf3a423e8d_purepng.com-microsoft-logologobrand-logoiconslogos-251519939132du80p-p-800.png 800w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/6850ba39d54663bf3a423e8d_purepng.com-microsoft-logologobrand-logoiconslogos-251519939132du80p-p-1080.png 1080w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/6850ba39d54663bf3a423e8d_purepng.com-microsoft-logologobrand-logoiconslogos-251519939132du80p-p-1600.png 1600w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/6850ba39d54663bf3a423e8d_purepng.com-microsoft-logologobrand-logoiconslogos-251519939132du80p-p-2000.png 2000w, https://cdn.prod.website-files.com/68349e4efae79478285634ff/6850ba39d54663bf3a423e8d_purepng.com-microsoft-logologobrand-logoiconslogos-251519939132du80p.png 2124w" class="footer2_logo"/></div></div></div></div><div class="footer2_right-wrapper"><div class="margin-bottom margin-xsmall"><div class="text-weight-semibold">Stay updated on features and releases</div></div><a href="https://form.naaic.ai/subscribe" class="button w-button">Subscribe</a></div></div><div class="divider-horizontal margin-bottom margin-medium"></div><div class="footer2_bottom-wrapper"><div class="w-layout-grid footer2_legal-list"><div id="w-node-_405a21c6-c398-6e76-c50a-33c9e2ef0213-e2ef01c4" class="footer2_credit-text">© 2026 NAAIC. All rights reserved.</div><a href="#" class="footer2_legal-link">Privacy Policy</a><a href="#" class="footer2_legal-link">Terms of Service</a><a href="#" class="footer2_legal-link">Cookies Settings</a></div><div class="w-layout-grid footer2_social-list"><a href="https://www.linkedin.com/company/national-applied-ai-consortium" target="_blank" class="footer2_social-link w-inline-block"><div class="icon-embed-xsmall w-embed"><svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.5 3C3.67157 3 3 3.67157 3 4.5V19.5C3 20.3284 3.67157 21 4.5 21H19.5C20.3284 21 21 20.3284 21 19.5V4.5C21 3.67157 20.3284 3 19.5 3H4.5ZM8.52076 7.00272C8.52639 7.95897 7.81061 8.54819 6.96123 8.54397C6.16107 8.53975 5.46357 7.90272 5.46779 7.00413C5.47201 6.15897 6.13998 5.47975 7.00764 5.49944C7.88795 5.51913 8.52639 6.1646 8.52076 7.00272ZM12.2797 9.76176H9.75971H9.7583V18.3216H12.4217V18.1219C12.4217 17.742 12.4214 17.362 12.4211 16.9819V16.9818V16.9816V16.9815V16.9812C12.4203 15.9674 12.4194 14.9532 12.4246 13.9397C12.426 13.6936 12.4372 13.4377 12.5005 13.2028C12.7381 12.3253 13.5271 11.7586 14.4074 11.8979C14.9727 11.9864 15.3467 12.3141 15.5042 12.8471C15.6013 13.1803 15.6449 13.5389 15.6491 13.8863C15.6605 14.9339 15.6589 15.9815 15.6573 17.0292V17.0294C15.6567 17.3992 15.6561 17.769 15.6561 18.1388V18.3202H18.328V18.1149C18.328 17.6629 18.3278 17.211 18.3275 16.7591V16.759V16.7588C18.327 15.6293 18.3264 14.5001 18.3294 13.3702C18.3308 12.8597 18.276 12.3563 18.1508 11.8627C17.9638 11.1286 17.5771 10.5211 16.9485 10.0824C16.5027 9.77019 16.0133 9.5691 15.4663 9.5466C15.404 9.54401 15.3412 9.54062 15.2781 9.53721L15.2781 9.53721L15.2781 9.53721C14.9984 9.52209 14.7141 9.50673 14.4467 9.56066C13.6817 9.71394 13.0096 10.0641 12.5019 10.6814C12.4429 10.7522 12.3852 10.8241 12.2991 10.9314L12.2991 10.9315L12.2797 10.9557V9.76176ZM5.68164 18.3244H8.33242V9.76733H5.68164V18.3244Z" fill="CurrentColor"/>
+</svg></div></a><a href="https://www.youtube.com/@NAAICMDC" target="_blank" class="footer2_social-link w-inline-block"><div class="icon-embed-xsmall w-embed"><svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M20.5686 4.77345C21.5163 5.02692 22.2555 5.76903 22.5118 6.71673C23.1821 9.42042 23.1385 14.5321 22.5259 17.278C22.2724 18.2257 21.5303 18.965 20.5826 19.2213C17.9071 19.8831 5.92356 19.8015 3.40294 19.2213C2.45524 18.9678 1.71595 18.2257 1.45966 17.278C0.827391 14.7011 0.871044 9.25144 1.44558 6.73081C1.69905 5.78311 2.44116 5.04382 3.38886 4.78753C6.96561 4.0412 19.2956 4.282 20.5686 4.77345ZM9.86682 8.70227L15.6122 11.9974L9.86682 15.2925V8.70227Z" fill="CurrentColor"/>
+</svg></div></a></div></div></div></footer><script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=68349e4efae79478285634ff" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/js/webflow.schunk.36b8fb49256177c8.js" type="text/javascript" integrity="sha384-4abIlA5/v7XaW1HMXKBgnUuhnjBYJ/Z9C1OSg4OhmVw9O3QeHJ/qJqFBERCDPv7G" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/js/webflow.schunk.e4e5c3c72cfd163a.js" type="text/javascript" integrity="sha384-CEQtvTwOP8qNuEOCQC2nbhmqolsOFnUUhSpahuvysqDvZaMQKfEJ+RxHtJdkEoh2" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/68349e4efae79478285634ff/js/webflow.414d2e53.aacbc83010bcefa7.js" type="text/javascript" integrity="sha384-bUjYZb2nlplkZyydvG8WeYoWs4u8Vmje6HI1BUuKrPuG9kyw4GSwKZ1bYdeLg8ZM" crossorigin="anonymous"></script><script src="https://cdn.jsdelivr.net/npm/countup.js@2.8.0/dist/countUp.umd.min.js"></script>
+<script>
+(() => {
+  console.log('Counter script loaded');
+  
+  const run = () => {
+    console.log('Running counter initialization...');
+    console.log('CountUp available:', typeof countUp !== 'undefined');
+    
+    // CountUp UMD version exposes 'countUp' global
+    if (typeof countUp === 'undefined') {
+      console.error('CountUp library not loaded!');
+      return;
+    }
+    
+    const counters = document.querySelectorAll('.count-number');
+    console.log('Found counters:', counters.length);
+    
+    if (!counters.length) {
+      console.warn('No elements with .count-number class found');
+      return;
+    }
+    
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    
+    const formatAbbrev = (value, abbrev, decimals) => {
+      if (!abbrev) return value.toLocaleString(undefined, { maximumFractionDigits: decimals });
+      if (abbrev === 'k') return (value / 1e3).toFixed(decimals) + 'K';
+      if (abbrev === 'm') return (value / 1e6).toFixed(decimals) + 'M';
+      if (abbrev === 'b') return (value / 1e9).toFixed(decimals) + 'B';
+      return value.toLocaleString(undefined, { maximumFractionDigits: decimals });
+    };
+    
+    const optionsFrom = (el) => {
+      const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+      const prefix   = el.getAttribute('data-prefix') || '';
+      const suffix   = el.getAttribute('data-suffix') || '';
+      const duration = prefersReduced ? 0.1 : parseFloat(el.getAttribute('data-duration') || '2');
+      const abbrev   = (el.getAttribute('data-abbrev') || '').toLowerCase();
+      return {
+        decimalPlaces: decimals,
+        duration,
+        formattingFn: (n) => prefix + formatAbbrev(n, abbrev, decimals) + suffix
+      };
+    };
+    
+    const startCounter = (el) => {
+      const target = parseFloat(el.getAttribute('data-target') || '0');
+      const startVal = 0;
+      
+      console.log('Starting counter:', {
+        target,
+        element: el,
+        options: optionsFrom(el)
+      });
+      
+      el.setAttribute('aria-live', 'polite');
+      
+      // Use the UMD global CountUp constructor
+      const counter = new countUp.CountUp(el, target, { ...optionsFrom(el), startVal });
+      
+      if (counter.error) {
+        console.error('CountUp error:', counter.error);
+      } else {
+        counter.start();
+        console.log('Counter started successfully');
+      }
+    };
+    
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          console.log('Counter entered viewport:', entry.target);
+          startCounter(entry.target);
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2, rootMargin: '0px 0px -10% 0px' });
+    
+    counters.forEach(el => {
+      console.log('Observing counter element:', el);
+      observer.observe(el);
+    });
+  };
+  
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', run);
+  } else {
+    setTimeout(run, 100);
+  }
+})();
+</script></body></html>
