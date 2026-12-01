@@ -169,3 +169,11 @@ def test_a_page_without_a_title_fails():
 def test_a_redesigned_list_page_fails():
     with pytest.raises(ValueError):
         list_page_entries("<html><body>No events here</body></html>")
+
+
+def test_an_empty_upcoming_list_is_not_an_error():
+    upcoming = page("upcoming-events.html")
+    start = upcoming.index('<div role="list" class="event1_list w-dyn-items">')
+    end = upcoming.index('<div class="button-group padding-top padding-medium">', start)
+    empty = upcoming[:start] + '<div class="w-dyn-empty"><div>No items found.</div></div></div>' + upcoming[end:]
+    assert list_page_entries(empty) == {}
