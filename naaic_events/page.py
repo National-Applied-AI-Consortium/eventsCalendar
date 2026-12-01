@@ -49,7 +49,7 @@ PAGE = """\
 <body>
 <h1>{name} in your calendar</h1>
 <p>Every event on naaic.ai, in a calendar you can add to Outlook. Once added, it stays up to date
-by itself: new events appear, changed events are updated and cancelled events disappear.
+by itself: new events appear, changed events are updated and events taken off the website disappear.
 You can see it, but not change it.</p>
 
 <h2>The calendar's address</h2>
@@ -67,7 +67,7 @@ You can see it, but not change it.</p>
   <li>Choose <b>Subscribe from web</b>.</li>
   <li>Paste the address, give the calendar a name (for example &ldquo;{name}&rdquo;) and select <b>Import</b>.</li>
 </ol>
-<p>The calendar then appears in your list of calendars, and in Outlook on your computer and phone.</p>
+<p>The calendar then appears in your list of calendars, usually under <b>Other calendars</b>.</p>
 
 <p class="note">Changes on the website reach your calendar within some hours, not at once.
 Outlook decides when to look for them.</p>
