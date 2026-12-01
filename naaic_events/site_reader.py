@@ -85,6 +85,9 @@ def list_page_entries(page: str) -> dict[str, dict]:
     """Summary and tags per event slug, from an Upcoming or Past list page."""
     items = re.split(r'(?=<div data-event-date=")', page)[1:]
     if not items:
+        # Webflow writes an empty state in place of the items when a list is empty.
+        if "event1_list-wrapper" in page and "w-dyn-empty" in page:
+            return {}
         raise ValueError("a list page shows no events; has its layout changed?")
     found = {}
     for item in items:
