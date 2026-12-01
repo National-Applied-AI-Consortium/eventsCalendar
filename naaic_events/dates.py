@@ -62,8 +62,8 @@ def read_when(date_text: str, time_text: str, all_dates: str = "") -> When:
     if not m.group(4):
         return When(first_day=day, last_day=day, start=start, end=start + ASSUMED_LENGTH, end_assumed=True)
     end = clock(m.group(4), m.group(5), end_ampm)
-    if end <= start and not m.group(3):  # "11:00 - 1:00 PM": the start is in the morning
-        start -= dt.timedelta(hours=12)
+    if end <= start and not m.group(3) and 7 <= start.hour - 12 <= 11:
+        start -= dt.timedelta(hours=12)  # "11:00 - 1:00 PM": the start is in the morning
     if end <= start:
         raise DateError(f'the time ends before it starts: "{time_text}"')
     return When(first_day=day, last_day=day, start=start, end=end)
