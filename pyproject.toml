@@ -1,0 +1,17 @@
+[project]
+name = "naaic-events-calendar"
+version = "0.1.0"
+description = "The events on naaic.ai as a calendar file people can subscribe to"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
