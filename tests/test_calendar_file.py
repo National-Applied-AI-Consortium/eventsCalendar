@@ -132,6 +132,8 @@ def test_calendar_file_has_its_name_and_every_event(site):
     assert lines[0] == "BEGIN:VCALENDAR" and lines[-1] == "END:VCALENDAR"
     assert "X-WR-CALNAME:NAAIC events" in lines
     assert "METHOD:PUBLISH" in lines
+    # the refresh hint matches the publishing schedule (every 3 hours)
+    assert "REFRESH-INTERVAL;VALUE=DURATION:PT3H" in lines and "X-PUBLISHED-TTL:PT3H" in lines
     blocks = vevents(lines)
     assert [prop(b, "UID") for b in blocks] == [f"{e.slug}@naaic.ai" for e in events]
     for block in blocks:
