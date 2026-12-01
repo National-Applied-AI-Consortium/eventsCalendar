@@ -24,8 +24,6 @@ EVENTS_JSON = "events.json"
 FINGERPRINTS = "fingerprints.txt"
 MAX_DROP = Fraction(1, 10)
 
-ISSUE_TITLE = "The events calendar was not updated"
-
 
 class TooFewEvents(Exception):
     """The guardrail stopped the run; the message says why, in plain words."""
