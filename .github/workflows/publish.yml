@@ -16,6 +16,10 @@ on:
         description: "Publish even if many events disappeared (only after checking the website)"
         type: boolean
         default: false
+      test_failure:
+        description: "Test: make this run fail on purpose (nothing is published; the failure issue is opened)"
+        type: boolean
+        default: false
   pull_request:
 
 permissions: {}
@@ -54,9 +58,11 @@ jobs:
         id: check
         env:
           ACCEPT_DROP: ${{ inputs.accept_drop }}
+          TEST_FAILURE: ${{ inputs.test_failure }}
         run: |
           args=(check --record-to "$RUNNER_TEMP/record")
           if [ "$ACCEPT_DROP" = true ]; then args+=(--accept-drop); fi
+          if [ "$TEST_FAILURE" = true ]; then args+=(--test-failure); fi
           uv run publish.py "${args[@]}" 2>> "$RUNNER_TEMP/problems.txt" \
             || { cat "$RUNNER_TEMP/problems.txt" >&2; exit 1; }
 
