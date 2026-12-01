@@ -1,0 +1,2068 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NAAIC//Events from naaic.ai//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NAAIC events
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:national-ai-conference-2027@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:National AI Conference 2027
+LOCATION:Houston\, Texas
+DESCRIPTION:The National Conference on Artificial Intelligence will be ho
+ sted by Houston City Colleges on April 14 - 16\, 2027\, in Houston\, Texa
+ s. The call for speakers is open!\nAll dates: April 14-16\, 2027\nSign up
+  or watch: https://forms.cloud.microsoft/pages/responsepage.aspx?id=bVPcv
+ oCTEE2ZVN38j1tb3Z8EhOuXuItOuRvIE2z0i_dUNzJSOUVZTTk2SFFNQTEzVTZOWjNHR1U4NC
+ 4u&origin=lprLink&route=shorturl\nDetails: https://www.naaic.ai/events/na
+ tional-ai-conference-2027
+URL:https://www.naaic.ai/events/national-ai-conference-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:expanding-ai-and-cloud-education-opportunities-with-oracle@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261210T170000Z
+DTEND:20261210T180000Z
+SUMMARY:Info Session: Expanding AI and Cloud Education Opportunities with
+  Oracle
+LOCATION:Zoom
+DESCRIPTION:Join NAAIC and Oracle to discover educational resources\, pro
+ fessional development opportunities\, and AI and cloud computing tools av
+ ailable to support community college faculty and students.\nSign up or wa
+ tch: https://mdc-edu.zoom.us/meeting/register/iOvep1YET1iA74XInlsMcQ\nDet
+ ails: https://www.naaic.ai/events/expanding-ai-and-cloud-education-opport
+ unities-with-oracle
+URL:https://www.naaic.ai/events/expanding-ai-and-cloud-education-opportun
+ ities-with-oracle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:exploring-ai-education-opportunities-with-dell-technologies@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261208T190000Z
+DTEND:20261208T200000Z
+SUMMARY:Info Session: Exploring AI Education Opportunities with Dell Tech
+ nologies
+LOCATION:Zoom
+DESCRIPTION:Join NAAIC and Dell Technologies to explore how our new partn
+ ership can support AI education through innovative technologies\, educati
+ onal resources\, and hands-on learning opportunities.\nSign up or watch: 
+ https://mdc-edu.zoom.us/meeting/register/WvJ3v05ST8OwOvUSrolWxg\nDetails:
+  https://www.naaic.ai/events/exploring-ai-education-opportunities-with-de
+ ll-technologies
+URL:https://www.naaic.ai/events/exploring-ai-education-opportunities-with
+ -dell-technologies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-tools-for-college-faculty-series-5@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261119T203000Z
+DTEND:20261119T213000Z
+SUMMARY:AI Tools for College Faculty Series
+LOCATION:Live Online
+DESCRIPTION:Explore practical strategies for applying AI in higher educat
+ ion through real-world faculty workflows\, classroom use cases\, and resp
+ onsible implementation practices.\nSign up or watch: https://mdc-edu.zoom
+ .us/meeting/register/RMe1SWrWR9mX8_94r-BLKg\nDetails: https://www.naaic.a
+ i/events/ai-tools-for-college-faculty-series-5
+URL:https://www.naaic.ai/events/ai-tools-for-college-faculty-series-5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-tools-for-high-school-teachers-series-5@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261118T233000Z
+DTEND:20261119T003000Z
+SUMMARY:AI Tools for High School Teachers Series
+LOCATION:Live Online
+DESCRIPTION:Explore practical strategies for applying AI in high school e
+ ducation through real-world teacher workflows\, classroom use cases\, and
+  responsible implementation practices.\nSign up or watch: https://mdc-edu
+ .zoom.us/meeting/register/IF6is0m5SICvNfOe1hn-7g\nDetails: https://www.na
+ aic.ai/events/ai-tools-for-high-school-teachers-series-5
+URL:https://www.naaic.ai/events/ai-tools-for-high-school-teachers-series-
+ 5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-navigating-the-ai-landscape-balancing-learning-integrity
+ -with-career-readiness@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261116T230000Z
+DTEND:20261117T000000Z
+SUMMARY:Info Session | Navigating the AI Landscape: Balancing Learning In
+ tegrity with Career Readiness
+LOCATION:Zoom
+DESCRIPTION:As AI transforms education and work\, how can educators ensur
+ e it enhances rather than replaces learning? This webinar explores practi
+ cal strategies to support student success\, skill acquisition\, and caree
+ r readiness in an AI-driven world.\nSign up or watch: https://mdc-edu.zoo
+ m.us/meeting/register/OZuRXcMAS5eYmyLCThQygg\nDetails: https://www.naaic.
+ ai/events/info-session-navigating-the-ai-landscape-balancing-learning-int
+ egrity-with-career-readiness
+URL:https://www.naaic.ai/events/info-session-navigating-the-ai-landscape-
+ balancing-learning-integrity-with-career-readiness
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-tools-for-college-faculty-series-4@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261113T203000Z
+DTEND:20261113T213000Z
+SUMMARY:AI Tools for College Faculty Series
+LOCATION:Live Online
+DESCRIPTION:Explore ethical and practical uses of AI in higher education 
+ through a virtual professional learning series focused on AI tools and re
+ al-world faculty applications. Attend the sessions that best support your
+  work.\nAll dates: 11/13/2026 - 11/19/2026\nSign up or watch: https://mdc
+ -edu.zoom.us/meeting/register/RMe1SWrWR9mX8_94r-BLKg\nDetails: https://ww
+ w.naaic.ai/events/ai-tools-for-college-faculty-series-4
+URL:https://www.naaic.ai/events/ai-tools-for-college-faculty-series-4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-tools-for-high-school-teachers-series-4@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261112T233000Z
+DTEND:20261113T003000Z
+SUMMARY:AI Tools for High School Teachers Series
+LOCATION:Live Online
+DESCRIPTION:Explore ethical and practical uses of AI in high school educa
+ tion through a virtual professional learning series focused on AI tools a
+ nd real-world classroom applications. Attend the sessions that best suppo
+ rt your work.\nAll dates: 11/12/2026 - 11/18/2026\nSign up or watch: http
+ s://mdc-edu.zoom.us/meeting/register/IF6is0m5SICvNfOe1hn-7g\nDetails: htt
+ ps://www.naaic.ai/events/ai-tools-for-high-school-teachers-series-4
+URL:https://www.naaic.ai/events/ai-tools-for-high-school-teachers-series-
+ 4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-tools-for-college-faculty-series-3@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261112T203000Z
+DTEND:20261112T213000Z
+SUMMARY:AI Tools for College Faculty Series
+LOCATION:Live Online
+DESCRIPTION:Explore ethical and practical uses of AI in higher education 
+ through a virtual professional learning series focused on AI tools and re
+ al-world faculty applications. Attend the sessions that best support your
+  work.\nAll dates: 11/12/2026 - 11/19/2026\nSign up or watch: https://mdc
+ -edu.zoom.us/meeting/register/RMe1SWrWR9mX8_94r-BLKg\nDetails: https://ww
+ w.naaic.ai/events/ai-tools-for-college-faculty-series-3
+URL:https://www.naaic.ai/events/ai-tools-for-college-faculty-series-3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-tools-for-high-school-teachers-series-3@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261111T233000Z
+DTEND:20261112T003000Z
+SUMMARY:AI Tools for High School Teachers Series
+LOCATION:Live Online
+DESCRIPTION:Explore ethical and practical uses of AI in high school educa
+ tion through a virtual professional learning series focused on AI tools a
+ nd real-world classroom applications. Attend the sessions that best suppo
+ rt your work.\nAll dates: 11/11/2026 - 11/18/2026\nSign up or watch: http
+ s://mdc-edu.zoom.us/meeting/register/IF6is0m5SICvNfOe1hn-7g\nDetails: htt
+ ps://www.naaic.ai/events/ai-tools-for-high-school-teachers-series-3
+URL:https://www.naaic.ai/events/ai-tools-for-high-school-teachers-series-
+ 3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knowledge-pillars-ai-certifications-teacher-academy-nov-2026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261110T230000Z
+DTEND:20261111T010000Z
+SUMMARY:Knowledge Pillars AI Certifications Teacher Academy
+LOCATION:Live Online and Asynchronous
+DESCRIPTION:Bring industry-recognized AI credentials to your high school 
+ classroom! Join the Knowledge Pillars Teacher Academy for free access to 
+ 3 stackable AI certifications.\nAll dates: 11/10/2026 to 1/31/2027\nSign 
+ up or watch: https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Bmh
+ isP_Ok0OCHvmj5maJO20y7ga_QsNMtSvUARYwbuJUMkFEVFRTT05ZNkxaR1dIOElKWEpaVTQw
+ WS4u\nDetails: https://www.naaic.ai/events/knowledge-pillars-ai-certifica
+ tions-teacher-academy-nov-2026
+URL:https://www.naaic.ai/events/knowledge-pillars-ai-certifications-teach
+ er-academy-nov-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-microsoft-elevate-for-educators@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261109T230000Z
+DTEND:20261110T000000Z
+SUMMARY:Info Session | Microsoft Elevate for Educators
+LOCATION:Zoom
+DESCRIPTION:The Microsoft Elevate Educator community is designed to help 
+ educators grow from curious learners to global change-makers. Begin as an
+  Explorer\, where you'll access essential resources\, build connections\,
+  and start your journey toward innovation.\nSign up or watch: https://mdc
+ -edu.zoom.us/meeting/register/_SbjvE3iRIm8J1hYyEroJQ\nDetails: https://ww
+ w.naaic.ai/events/info-session-microsoft-elevate-for-educators
+URL:https://www.naaic.ai/events/info-session-microsoft-elevate-for-educat
+ ors
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-copilot-agents-workshop-for-community-college-faculty-nov-2
+ 026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261106T233000Z
+DTEND:20261107T010000Z
+SUMMARY:Microsoft Copilot Agents Workshop for Community College and High 
+ School Educators
+LOCATION:Teams
+DESCRIPTION:Join this interactive 90-min workshop for community college a
+ nd high school faculty. Learn how Microsoft Copilot Chat agents streamlin
+ e teaching and admin tasks. Build\, test\, and refine your custom agent u
+ sing Agent Builder!\nSign up or watch: https://events.teams.microsoft.com
+ /event/8feb71e6-5885-4c30-b5e2-b581d6bca7e0@b43dff63-4750-4ef8-956b-94797
+ ef0b843\nDetails: https://www.naaic.ai/events/microsoft-copilot-agents-wo
+ rkshop-for-community-college-faculty-nov-2026
+URL:https://www.naaic.ai/events/microsoft-copilot-agents-workshop-for-com
+ munity-college-faculty-nov-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-tools-for-college-faculty-series-2@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261106T203000Z
+DTEND:20261106T213000Z
+SUMMARY:AI Tools for College Faculty Series
+LOCATION:Live Online
+DESCRIPTION:Explore ethical and practical uses of AI in higher education 
+ through a virtual professional learning series focused on AI tools and re
+ al-world faculty applications. Attend the sessions that best support your
+  work.\nAll dates: 11/06/2026 - 11/19/2026\nSign up or watch: https://mdc
+ -edu.zoom.us/meeting/register/RMe1SWrWR9mX8_94r-BLKg\nDetails: https://ww
+ w.naaic.ai/events/ai-tools-for-college-faculty-series-2
+URL:https://www.naaic.ai/events/ai-tools-for-college-faculty-series-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice-building-a-collective-mentorship-framework-with
+ -undergraduate-research-experiences@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261106T180000Z
+DTEND:20261106T190000Z
+SUMMARY:Community of Practice: Building a Collective Mentorship Framework
+  with Undergraduate Research Experiences
+LOCATION:Zoom
+DESCRIPTION:Explore how collaboration among colleges\, faculty\, students
+ \, and external partners creates meaningful undergraduate research experi
+ ences. Discover a collective mentorship framework that builds student con
+ fidence\, skills\, and success.\nSign up or watch: https://mdc-edu.zoom.u
+ s/meeting/register/daRA4kISQeuzjay_4vAhoA\nDetails: https://www.naaic.ai/
+ events/community-of-practice-building-a-collective-mentorship-framework-w
+ ith-undergraduate-research-experiences
+URL:https://www.naaic.ai/events/community-of-practice-building-a-collecti
+ ve-mentorship-framework-with-undergraduate-research-experiences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-tools-for-college-high-school-teachers-series-2@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261105T233000Z
+DTEND:20261106T003000Z
+SUMMARY:AI Tools for High School Teachers Series
+LOCATION:Live Online
+DESCRIPTION:Explore ethical and practical uses of AI in high school educa
+ tion through a virtual professional learning series focused on AI tools a
+ nd real-world classroom applications. Attend the sessions that best suppo
+ rt your work.\nAll dates: 11/05/2026 - 11/18/2026\nSign up or watch: http
+ s://mdc-edu.zoom.us/meeting/register/IF6is0m5SICvNfOe1hn-7g\nDetails: htt
+ ps://www.naaic.ai/events/ai-tools-for-college-high-school-teachers-series
+ -2
+URL:https://www.naaic.ai/events/ai-tools-for-college-high-school-teachers
+ -series-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-tools-for-college-faculty-series@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261105T203000Z
+DTEND:20261105T213000Z
+SUMMARY:AI Tools for College Faculty Series
+LOCATION:Live Online
+DESCRIPTION:Explore ethical and practical uses of AI in higher education 
+ through a virtual professional learning series focused on AI tools and re
+ al-world faculty applications. Attend the full series or select individua
+ l sessions.\nAll dates: 11/05/2026 - 11/19/2026\nSign up or watch: https:
+ //mdc-edu.zoom.us/meeting/register/RMe1SWrWR9mX8_94r-BLKg\nDetails: https
+ ://www.naaic.ai/events/ai-tools-for-college-faculty-series
+URL:https://www.naaic.ai/events/ai-tools-for-college-faculty-series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-tools-for-college-high-school-teachers-series@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261104T233000Z
+DTEND:20261105T003000Z
+SUMMARY:AI Tools for High School Teachers Series
+LOCATION:Live Online
+DESCRIPTION:Explore ethical and practical uses of AI in high school educa
+ tion through a virtual professional learning series focused on AI tools a
+ nd real-world teacher applications. Attend the full series or select indi
+ vidual sessions.\nAll dates: 11/04/2026 - 11/18/2026\nSign up or watch: h
+ ttps://mdc-edu.zoom.us/meeting/register/IF6is0m5SICvNfOe1hn-7g\nDetails: 
+ https://www.naaic.ai/events/ai-tools-for-college-high-school-teachers-ser
+ ies
+URL:https://www.naaic.ai/events/ai-tools-for-college-high-school-teachers
+ -series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-guided-learning-experience-ai-productivity-workflows-
+ ai-at-work@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261103T170000Z
+DTEND:20261103T180000Z
+SUMMARY:IBM SkillsBuild Guided Learning Experience: AI Productivity Workf
+ lows (AI at Work)
+LOCATION:Virtual
+DESCRIPTION:Build practical confidence using AI to streamline everyday wo
+ rk\, reduce repetitive effort\, and improve personal productivity systems
+ .\nAll dates: November 3-10\, 2026\nSign up or watch: https://ibm.biz/~aF
+ CcJMwTW\nDetails: https://www.naaic.ai/events/ibm-skillsbuild-guided-lear
+ ning-experience-ai-productivity-workflows-ai-at-work
+URL:https://www.naaic.ai/events/ibm-skillsbuild-guided-learning-experienc
+ e-ai-productivity-workflows-ai-at-work
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice-naaic-opportunities-for-high-school-educators@n
+ aaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261029T220000Z
+DTEND:20261029T230000Z
+SUMMARY:Community of Practice: NAAIC Opportunities for High School Educat
+ ors
+LOCATION:Zoom
+DESCRIPTION:NAAIC’s Expansion for High School Educators: Information Se
+ ssion and Discussion\nSign up or watch: https://mdc-edu.zoom.us/meeting/r
+ egister/Xv55PoI7TbmzagkJbezFCA\nDetails: https://www.naaic.ai/events/comm
+ unity-of-practice-naaic-opportunities-for-high-school-educators
+URL:https://www.naaic.ai/events/community-of-practice-naaic-opportunities
+ -for-high-school-educators
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intel-agentic-ai-faculty-train-the-trainer-series-from-agentic-ai-use
+ r-to-solution-builder@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261029T160000Z
+DTEND:20261029T180000Z
+SUMMARY:Intel Agentic AI Faculty Train-the-Trainer Series From Agentic AI
+  User to Solution Builder
+LOCATION:Zoom
+DESCRIPTION:Join Intel’s 3-part Train-the-Trainer series on Agentic AI.
+  Explore modular curriculum paths from power-user basics to no-code and c
+ ode-based builders. All designed to equip faculty with ready-to-teach cou
+ rsework for next-generation tech and workforce programs.\nAll dates: Octo
+ ber 29\, 2026 - November 12\, 2026\nSign up or watch: https://mdc-edu.zoo
+ m.us/meeting/register/1ak0OK19SaqijmBJ_PSNGQ\nDetails: https://www.naaic.
+ ai/events/intel-agentic-ai-faculty-train-the-trainer-series-from-agentic-
+ ai-user-to-solution-builder
+URL:https://www.naaic.ai/events/intel-agentic-ai-faculty-train-the-traine
+ r-series-from-agentic-ai-user-to-solution-builder
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-ai-in-education-build-ai-tools-that-adapt-to-how-stud
+ ents-learn@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261027T160000Z
+DTEND:20261027T170000Z
+SUMMARY:IBM SkillsBuild AI in Education: Build AI Tools That Adapt to how
+  Students Learn
+LOCATION:Virtual
+DESCRIPTION:Discover current trends in educational AI and learn to design
+  effective\, responsible tools. Through a live demo with IBM Bob\, you'll
+  see how to build a sample tool from scratch while prioritizing student d
+ ata privacy\, accessibility\, and academic integrity.\nSign up or watch: 
+ https://ibm.biz/~VfKq4uanp\nDetails: https://www.naaic.ai/events/ibm-skil
+ lsbuild-ai-in-education-build-ai-tools-that-adapt-to-how-students-learn
+URL:https://www.naaic.ai/events/ibm-skillsbuild-ai-in-education-build-ai-
+ tools-that-adapt-to-how-students-learn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:comptia-ai-fundamentals-for-high-school-and-college-oct@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261026T230000Z
+DTEND:20261027T000000Z
+SUMMARY:CompTIA AI Fundamentals for High School and College Faculty
+LOCATION:Self-paced Online
+DESCRIPTION:Equip your students with vital AI fluency! Get free access to
+  CompTIA's 50-hour AI Fundamentals digital courseware and earn a CompCert
+ .\nSign up or watch: https://forms.cloud.microsoft/Pages/ResponsePage.asp
+ x?id=BmhisP_Ok0OCHvmj5maJO20y7ga_QsNMtSvUARYwbuJUOElPWTQwNzlWVEQ3WVBSTlpX
+ T0hZMFlEQi4u\nDetails: https://www.naaic.ai/events/comptia-ai-fundamental
+ s-for-high-school-and-college-oct
+URL:https://www.naaic.ai/events/comptia-ai-fundamentals-for-high-school-a
+ nd-college-oct
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-build-an-ai-project-that-makes-your-resume-stand-out-
+ @naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261020T160000Z
+DTEND:20261020T170000Z
+SUMMARY:IBM SkillsBuild: Build an AI Project That Makes Your Resume Stand
+  Out
+LOCATION:Virtual
+DESCRIPTION:Turn hands-on AI practice into a career-focused project that 
+ can help demonstrate applied skills to employers.\nSign up or watch: http
+ s://ibm.biz/~W5xPyc804\nDetails: https://www.naaic.ai/events/ibm-skillsbu
+ ild-build-an-ai-project-that-makes-your-resume-stand-out-
+URL:https://www.naaic.ai/events/ibm-skillsbuild-build-an-ai-project-that-
+ makes-your-resume-stand-out-
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:national-ai-summit@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261017
+SUMMARY:National AI Summit 2026 - Sold Out
+LOCATION:Chandler\, Arizona
+DESCRIPTION:The National Summit on Artificial Intelligence will be hosted
+  by Maricopa Community Colleges on October 14 - 16\, 2026\, in Chandler\,
+  Arizona. More information coming soon. You can RSVP already!\nAll dates:
+  October 14-16\, 2026\nSign up or watch: https://whova.com/web/sEVhdf%40o
+ Dd14lA7kqII2zkjiSbaWlETM3%40P7wzZsWhQ%3D/\nDetails: https://www.naaic.ai/
+ events/national-ai-summit
+URL:https://www.naaic.ai/events/national-ai-summit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-how-smart-is-your-spending-build-an-ai-powered-financ
+ e-tool@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261013T160000Z
+DTEND:20261013T170000Z
+SUMMARY:IBM SkillsBuild: How Smart is Your Spending? Build an AI-Powered 
+ Finance Tool
+LOCATION:Virtual
+DESCRIPTION:Examine how AI can support everyday financial awareness throu
+ gh simple tools that help users spot patterns and risks.\nSign up or watc
+ h: https://ibm.biz/~1jT2Gd1aH\nDetails: https://www.naaic.ai/events/ibm-s
+ killsbuild-how-smart-is-your-spending-build-an-ai-powered-finance-tool
+URL:https://www.naaic.ai/events/ibm-skillsbuild-how-smart-is-your-spendin
+ g-build-an-ai-powered-finance-tool
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice-ai-in-manufacturing@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261009T170000Z
+DTEND:20261009T183000Z
+SUMMARY:Community of Practice: AI in Manufacturing
+LOCATION:Zoom
+DESCRIPTION:Join leading experts from across industry and education for a
+ n in-depth Community of Practice session focused on the transformative im
+ pact of Artificial Intelligence in Manufacturing.\nSign up or watch: http
+ s://us06web.zoom.us/meeting/register/YaLEka6lSvyIc6U7coBx-w#/registration
+ \nDetails: https://www.naaic.ai/events/community-of-practice-ai-in-manufa
+ cturing
+URL:https://www.naaic.ai/events/community-of-practice-ai-in-manufacturing
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:curriculum-deep-dives-with-day-of-ai-oct-2026-6pm@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261006T220000Z
+DTEND:20261007T000000Z
+SUMMARY:Curriculum Deep-Dives with Day of AI
+LOCATION:Live Online
+DESCRIPTION:Master AI instruction with Day of AI! Get free\, turn-key hig
+ h school curriculum materials and training. Join the 8-hour virtual Curri
+ culum Deep-Dive this\, then collaborate in the Community of Practice. App
+ ly now to bring ready-to-use AI lessons to your class!\nAll dates: Octobe
+ r 6-14\, 2026\nSign up or watch: https://forms.cloud.microsoft/Pages/Resp
+ onsePage.aspx?id=BmhisP_Ok0OCHvmj5maJO20y7ga_QsNMtSvUARYwbuJUOFRNT00yNEZZ
+ SkpKOFEzRVBMVThaSUhERi4u\nDetails: https://www.naaic.ai/events/curriculum
+ -deep-dives-with-day-of-ai-oct-2026-6pm
+URL:https://www.naaic.ai/events/curriculum-deep-dives-with-day-of-ai-oct-
+ 2026-6pm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-in-healthcare-turn-patient-feedback-into-better-care@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261006T160000Z
+DTEND:20261006T170000Z
+SUMMARY:IBM SkillsBuild AI in Healthcare: Turn Patient Feedback Into Bett
+ er Care
+LOCATION:Virtual
+DESCRIPTION:See how AI can help organizations make sense of real-world fe
+ edback and support better service decisions.\nSign up or watch: https://i
+ bm.biz/~4mOndVPod\nDetails: https://www.naaic.ai/events/ai-in-healthcare-
+ turn-patient-feedback-into-better-care
+URL:https://www.naaic.ai/events/ai-in-healthcare-turn-patient-feedback-in
+ to-better-care
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:genai-and-microsoft-copilot-training-for-community-college-faculty-10
+ 1-102-oct-2026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261002T223000Z
+DTEND:20261003T000000Z
+SUMMARY:GenAI and Microsoft Copilot Training for Community College Facult
+ y (101 & 102)
+LOCATION:Online
+DESCRIPTION:This instructor-led webinar developed by Microsoft to provide
+  college faculty with a practical introduction to Generative AI and Micro
+ soft Copilot. This training covers ethical AI use\, effective prompting\,
+  and real-world applications.\nSign up or watch: https://events.teams.mic
+ rosoft.com/event/e1f1aa83-91cb-48a3-a2f4-292eb4f92e27@b43dff63-4750-4ef8-
+ 956b-94797ef0b843\nDetails: https://www.naaic.ai/events/genai-and-microso
+ ft-copilot-training-for-community-college-faculty-101-102-oct-2026
+URL:https://www.naaic.ai/events/genai-and-microsoft-copilot-training-for-
+ community-college-faculty-101-102-oct-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-ai-practitioner-training-oct-2026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261002T160000Z
+DTEND:20261002T183000Z
+SUMMARY:AWS AI Practitioner Training
+LOCATION:Virtual
+DESCRIPTION:Sessions cover AI/ML & MLOps fundamentals (SageMaker/Comprehe
+ nd)\, GenAI & LLM concepts (Bedrock prompt engineering)\, foundation mode
+ ls & RAG apps\, responsible AI & security guardrails\, and hands-on Agent
+ ic AI development with Kiro on AWS.\nAll dates: 10/02/2026 - 10/30/2026\n
+ Sign up or watch: https://forms.cloud.microsoft/r/6hvZemFL7A\nDetails: ht
+ tps://www.naaic.ai/events/aws-ai-practitioner-training-oct-2026
+URL:https://www.naaic.ai/events/aws-ai-practitioner-training-oct-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:genai-and-microsoft-copilot-training-for-community-college-staff-101-
+ 102-oct-2026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20261001T223000Z
+DTEND:20261002T000000Z
+SUMMARY:GenAI and Microsoft Copilot Training for Community College Staff 
+ (101 & 102)
+LOCATION:Online
+DESCRIPTION:This instructor-led webinar developed by Microsoft to provide
+  college staff with a practical introduction to Generative AI and Microso
+ ft Copilot. This training covers ethical AI use\, effective prompting\, a
+ nd real-world applications.\nSign up or watch: https://events.teams.micro
+ soft.com/event/b59221a7-906f-42d4-a095-036c6777956e@b43dff63-4750-4ef8-95
+ 6b-94797ef0b843\nDetails: https://www.naaic.ai/events/genai-and-microsoft
+ -copilot-training-for-community-college-staff-101-102-oct-2026
+URL:https://www.naaic.ai/events/genai-and-microsoft-copilot-training-for-
+ community-college-staff-101-102-oct-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-build-an-ai-wellness-app-in-60-minutes@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260929T160000Z
+DTEND:20260929T170000Z
+SUMMARY:IBM SkillsBuild: Build an AI Wellness App in 60 Minutes
+LOCATION:Virtual
+DESCRIPTION:Create a practical app concept that connects everyday wellnes
+ s goals with approachable AI-powered development.\nSign up or watch: http
+ s://ibm.biz/~3RNSaoSlT\nDetails: https://www.naaic.ai/events/ibm-skillsbu
+ ild-build-an-ai-wellness-app-in-60-minutes
+URL:https://www.naaic.ai/events/ibm-skillsbuild-build-an-ai-wellness-app-
+ in-60-minutes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-copilot-agents-workshop-for-community-college-faculty-sep-2
+ 026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260925T193000Z
+DTEND:20260925T210000Z
+SUMMARY:Microsoft Copilot Agents Workshop for Community College and High 
+ School Educators
+LOCATION:Teams
+DESCRIPTION:Join this interactive 90-min workshop for community college a
+ nd high school faculty. Learn how Microsoft Copilot Chat agents streamlin
+ e teaching and admin tasks. Build\, test\, and refine your custom agent u
+ sing Agent Builder!\nSign up or watch: https://events.teams.microsoft.com
+ /event/a1b2d18d-e0f1-4913-b447-79e796e23704@b43dff63-4750-4ef8-956b-94797
+ ef0b843\nDetails: https://www.naaic.ai/events/microsoft-copilot-agents-wo
+ rkshop-for-community-college-faculty-sep-2026
+URL:https://www.naaic.ai/events/microsoft-copilot-agents-workshop-for-com
+ munity-college-faculty-sep-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:strategies-for-teaching-ai-readiness-with-aiedu-fall-2026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260924T220000Z
+DTEND:20260924T233000Z
+SUMMARY:Strategies for Teaching AI Readiness with aiEDU
+LOCATION:Live Online
+DESCRIPTION:Build your AI readiness and master lesson implementation! Joi
+ n this 5-week national virtual cohort with aiEDU. High school computer sc
+ ience\, robotics\, and tech teachers will explore industry-aligned curric
+ ulum and engage in reflective peer reviews from Aug–Nov.\nAll dates: 9/
+ 24/2026 to 11/19/2026\nSign up or watch: https://forms.cloud.microsoft/r/
+ gcijk90raT\nDetails: https://www.naaic.ai/events/strategies-for-teaching-
+ ai-readiness-with-aiedu-fall-2026
+URL:https://www.naaic.ai/events/strategies-for-teaching-ai-readiness-with
+ -aiedu-fall-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-build-the-ultimate-ticket-tracker-with-al@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260922T160000Z
+DTEND:20260922T170000Z
+SUMMARY:IBM SkillsBuild: Build the Ultimate Ticket Tracker with AI
+LOCATION:Virtual
+DESCRIPTION:Explore how AI can turn a high-interest event scenario into a
+  practical\, beginner-friendly app-building experience.\nSign up or watch
+ : https://ibm.biz/~AH6IgEKKd\nDetails: https://www.naaic.ai/events/ibm-sk
+ illsbuild-build-the-ultimate-ticket-tracker-with-al
+URL:https://www.naaic.ai/events/ibm-skillsbuild-build-the-ultimate-ticket
+ -tracker-with-al
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-decoding-responsible-ai@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260918T150000Z
+DTEND:20260918T160000Z
+SUMMARY:IBM SkillsBuild: Decoding Responsible AI
+LOCATION:Virtual
+DESCRIPTION:Explore the ethical dimensions of artificial intelligence. Op
+ en to adult learners (18+)\, this session teaches you how to evaluate fai
+ rness and transparency\, analyze AI ethics dilemmas\, and make responsibl
+ e decisions when using AI tools.\nSign up or watch: https://ibm.biz/~6f0I
+ ZYJXc\nDetails: https://www.naaic.ai/events/ibm-skillsbuild-decoding-resp
+ onsible-ai
+URL:https://www.naaic.ai/events/ibm-skillsbuild-decoding-responsible-ai
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knowledge-pillars-ai-certifications-teacher-academy-sep-2026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260916T220000Z
+DTEND:20260917T000000Z
+SUMMARY:Knowledge Pillars AI Certifications Teacher Academy
+LOCATION:Live Online and Asynchronous
+DESCRIPTION:Bring industry-recognized AI credentials to your high school 
+ classroom! Join the Knowledge Pillars Teacher Academy for free access to 
+ 3 stackable AI certifications.\nAll dates: 9/16/2026 to 1/31/2027\nSign u
+ p or watch: https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Bmhi
+ sP_Ok0OCHvmj5maJO20y7ga_QsNMtSvUARYwbuJUMkFEVFRTT05ZNkxaR1dIOElKWEpaVTQwW
+ S4u\nDetails: https://www.naaic.ai/events/knowledge-pillars-ai-certificat
+ ions-teacher-academy-sep-2026
+URL:https://www.naaic.ai/events/knowledge-pillars-ai-certifications-teach
+ er-academy-sep-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-zero-cost-ai-data-science-resources-with-nsf-cloudbank-c
+ lassroom@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260916T180000Z
+DTEND:20260916T190000Z
+SUMMARY:Info Session: Zero-Cost AI & Data Science Resources with NSF Clou
+ dbank Classroom
+LOCATION:Zoom
+DESCRIPTION:Join NAAIC and NSF Cloudbank Classroom for an info session an
+ d learn how you can bring Interactive\, Open-Source Instructional Tools t
+ o Your Courses\nSign up or watch: https://mdc-edu.zoom.us/meeting/registe
+ r/xSWLlm5wQUCVCcWHJxXC6Q\nDetails: https://www.naaic.ai/events/info-sessi
+ on-zero-cost-ai-data-science-resources-with-nsf-cloudbank-classroom
+URL:https://www.naaic.ai/events/info-session-zero-cost-ai-data-science-re
+ sources-with-nsf-cloudbank-classroom
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-under-the-hood-with-ai4k12-org-fall-2026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260915T230000Z
+DTEND:20260916T010000Z
+SUMMARY:AI Under the Hood with AI4K12.org
+LOCATION:Live Online
+DESCRIPTION:Master AI and launch hands-on projects! Join the virtual AI U
+ nder the Hood cohort with AI4K12.org. Through 4 live sessions from Sept
+ –Dec\, high school CS/AI teachers will dive into neural networks\, genA
+ I\, and practical lessons. Apply now to upgrade your classroom!\nAll date
+ s: 9/15/2026 to 12/15/2026\nSign up or watch: https://forms.cloud.microso
+ ft/Pages/ResponsePage.aspx?id=BmhisP_Ok0OCHvmj5maJO20y7ga_QsNMtSvUARYwbuJ
+ UQkRIR1MwSFFZMTVMV1hOOEZOS0VaMkRIQi4u\nDetails: https://www.naaic.ai/even
+ ts/ai-under-the-hood-with-ai4k12-org-fall-2026
+URL:https://www.naaic.ai/events/ai-under-the-hood-with-ai4k12-org-fall-20
+ 26
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice---interactive-course-design-walkthrough-for-res
+ ponsible-ai-alternative-grading@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260911T170000Z
+DTEND:20260911T180000Z
+SUMMARY:Community of Practice: Interactive Course Design Walkthrough for 
+ Responsible AI & Alternative Grading
+LOCATION:Zoom
+DESCRIPTION:Community of Practice with Professor Pam Schmelz from Ivy Tec
+ h Community College on a walkthrough of a course designed to use Learning
+ -Centered Assessments and Responsible\nSign up or watch: https://mdc-edu.
+ zoom.us/meeting/register/qQMzP71mQiSAhxwBtrZk_g\nDetails: https://www.naa
+ ic.ai/events/community-of-practice---interactive-course-design-walkthroug
+ h-for-responsible-ai-alternative-grading
+URL:https://www.naaic.ai/events/community-of-practice---interactive-cours
+ e-design-walkthrough-for-responsible-ai-alternative-grading
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-copilot-agents-workshop-for-community-college-faculty@naaic
+ .ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260828T193000Z
+DTEND:20260828T210000Z
+SUMMARY:Microsoft Copilot Agents Workshop for Community College and High 
+ School Educators
+LOCATION:Teams
+DESCRIPTION:Join this interactive 90-min workshop for community college a
+ nd high school educators. Learn how Microsoft Copilot Chat agents streaml
+ ine teaching and admin tasks. Build\, test\, and refine your custom agent
+  using Agent Builder!\nAll dates: 08/28/26\nSign up or watch: https://eve
+ nts.teams.microsoft.com/event/55b583bf-ef16-49b2-a8c5-9cc266552cef@b43dff
+ 63-4750-4ef8-956b-94797ef0b843\nDetails: https://www.naaic.ai/events/micr
+ osoft-copilot-agents-workshop-for-community-college-faculty
+URL:https://www.naaic.ai/events/microsoft-copilot-agents-workshop-for-com
+ munity-college-faculty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-naaic-info-session-a-comprehensive-approach-to-ai-education-throu
+ gh-ibm-skillsbuild@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260827T160000Z
+DTEND:20260827T170000Z
+SUMMARY:IBM & NAAIC Info Session: A Comprehensive Approach to AI Educatio
+ n through IBM SkillsBuild
+LOCATION:Zoom
+DESCRIPTION:Join NAAIC and IBM SkillsBuild for an info session and discov
+ er free AI curriculum\, interactive platform tools\, and our upcoming fal
+ l webinar series\nSign up or watch: https://mdc-edu.zoom.us/meeting/regis
+ ter/LySo9qdfTUCECwu6lZkGqQ\nDetails: https://www.naaic.ai/events/ibm-naai
+ c-info-session-a-comprehensive-approach-to-ai-education-through-ibm-skill
+ sbuild
+URL:https://www.naaic.ai/events/ibm-naaic-info-session-a-comprehensive-ap
+ proach-to-ai-education-through-ibm-skillsbuild
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-ai-fundamentals-a-training-series-for-high-school-educat
+ ors@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260825T220000Z
+DTEND:20260825T230000Z
+SUMMARY:Info Session: AI Fundamentals_A Training Series for High School E
+ ducators
+LOCATION:Virtual
+DESCRIPTION:Looking for a clear roadmap to equip your high school student
+ s with the essential artificial intelligence skills they need for the fut
+ ure?\nSign up or watch: https://home.edweb.net/webinar/ai20260825/\nDetai
+ ls: https://www.naaic.ai/events/info-session-ai-fundamentals-a-training-s
+ eries-for-high-school-educators
+URL:https://www.naaic.ai/events/info-session-ai-fundamentals-a-training-s
+ eries-for-high-school-educators
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-anxiety-to-agency@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260819T210000Z
+DTEND:20260819T220000Z
+SUMMARY:IBM SkillsBuild From Anxiety to Agency: Equipping Faculty to Teac
+ h Responsible AI
+LOCATION:Virtual
+DESCRIPTION:Empower higher education faculty and staff to navigate genera
+ tive AI with confidence. Learn practical teaching strategies to foster ac
+ ademic integrity\, build student critical thinking\, and integrate respon
+ sible AI practices into the college classroom.\nSign up or watch: https:/
+ /ibm.biz/~l4NzLBDom\nDetails: https://www.naaic.ai/events/ibm-skillsbuild
+ -anxiety-to-agency
+URL:https://www.naaic.ai/events/ibm-skillsbuild-anxiety-to-agency
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-ai-efficiency-for-faculty@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260812T210000Z
+DTEND:20260812T220000Z
+SUMMARY:IBM SkillsBuild: AI Efficiency for Faculty
+LOCATION:Virtual
+DESCRIPTION:Discover how AI enhances higher education. Learn to leverage 
+ AI tools for teaching\, research\, and administration while streamlining 
+ workflows\, boosting productivity\, and applying ethical AI practices res
+ ponsibly in academic environments.\nSign up or watch: https://ibm.biz/~YC
+ jXM5pUw\nDetails: https://www.naaic.ai/events/ibm-skillsbuild-ai-efficien
+ cy-for-faculty
+URL:https://www.naaic.ai/events/ibm-skillsbuild-ai-efficiency-for-faculty
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:curriculum-deep-dives-with-day-of-ai-august-2026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260811T140000Z
+DTEND:20260811T190000Z
+SUMMARY:Curriculum Deep-Dives with Day of AI
+LOCATION:Live Online
+DESCRIPTION:Master AI instruction with Day of AI! Get free\, turn-key hig
+ h school curriculum materials and training. Join the 8-hour virtual Curri
+ culum Deep-Dive this\, then collaborate in the Community of Practice. App
+ ly now to bring ready-to-use AI lessons to your class!\nAll dates: 8/11/2
+ 026 to 8/12/2026\nSign up or watch: https://forms.cloud.microsoft/Pages/R
+ esponsePage.aspx?id=BmhisP_Ok0OCHvmj5maJO20y7ga_QsNMtSvUARYwbuJUOFRNT00yN
+ EZZSkpKOFEzRVBMVThaSUhERi4u\nDetails: https://www.naaic.ai/events/curricu
+ lum-deep-dives-with-day-of-ai-august-2026
+URL:https://www.naaic.ai/events/curriculum-deep-dives-with-day-of-ai-augu
+ st-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:curriculum-deep-dives-with-day-of-ai-july-2026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260728T140000Z
+DTEND:20260728T190000Z
+SUMMARY:Curriculum Deep-Dives with Day of AI
+LOCATION:Live Online
+DESCRIPTION:Master AI instruction with Day of AI! Get free\, turn-key hig
+ h school curriculum materials and expert training. Join the 8-hour virtua
+ l Curriculum Deep-Dive\, then collaborate in the Community of Practice. A
+ pply now to bring ready-to-use AI lessons to your classroom!\nAll dates: 
+ 7/28/2026 to 7/29/2026\nSign up or watch: https://forms.cloud.microsoft/P
+ ages/ResponsePage.aspx?id=BmhisP_Ok0OCHvmj5maJO20y7ga_QsNMtSvUARYwbuJUOFR
+ NT00yNEZZSkpKOFEzRVBMVThaSUhERi4u\nDetails: https://www.naaic.ai/events/c
+ urriculum-deep-dives-with-day-of-ai-july-2026
+URL:https://www.naaic.ai/events/curriculum-deep-dives-with-day-of-ai-july
+ -2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knowledge-pillars-ai-certifications-teacher-academy@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260721T190000Z
+DTEND:20260721T210000Z
+SUMMARY:Knowledge Pillars AI Certifications Teacher Academy
+LOCATION:Live Online and Asynchronous
+DESCRIPTION:Bring industry-recognized AI credentials to your high school 
+ classroom! Join the Knowledge Pillars Teacher Academy for free access to 
+ 3 stackable AI certifications.\nAll dates: 7/21/2026 to 8/23/2026\nSign u
+ p or watch: https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Bmhi
+ sP_Ok0OCHvmj5maJO20y7ga_QsNMtSvUARYwbuJUMkFEVFRTT05ZNkxaR1dIOElKWEpaVTQwW
+ S4u\nDetails: https://www.naaic.ai/events/knowledge-pillars-ai-certificat
+ ions-teacher-academy
+URL:https://www.naaic.ai/events/knowledge-pillars-ai-certifications-teach
+ er-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice---ai-in-manufacturing-2@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260710T170000Z
+DTEND:20260710T180000Z
+SUMMARY:Community of Practice - AI in Manufacturing
+LOCATION:Zoom
+DESCRIPTION:Community of Practice session with the National Center for Ne
+ xt Generation Manufacturing and the Advanced Manufacturing Technical Educ
+ ation Collaborative\, exploring how AI and advanced manufacturing are sha
+ ping workforce pathways.\nSign up or watch: https://us06web.zoom.us/meeti
+ ng/register/bxP2XWy7QXakbyupkNUysw#/registration\nDetails: https://www.na
+ aic.ai/events/community-of-practice---ai-in-manufacturing-2
+URL:https://www.naaic.ai/events/community-of-practice---ai-in-manufacturi
+ ng-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:comptia-ai-fundamentals-training-for-high-school-teachers@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260707T190000Z
+DTEND:20260707T203000Z
+SUMMARY:CompTIA AI Fundamentals for High School Teachers
+LOCATION:Self-paced Online
+DESCRIPTION:Equip your high school students with vital AI fluency! Get fr
+ ee access to CompTIA’s 50-hour AI Fundamentals digital courseware and e
+ arn a CompCert.\nAll dates: 7/7/2026 to 9/7/2026\nSign up or watch: https
+ ://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=BmhisP_Ok0OCHvmj5maJO
+ 20y7ga_QsNMtSvUARYwbuJUOElPWTQwNzlWVEQ3WVBSTlpXT0hZMFlEQi4u\nDetails: htt
+ ps://www.naaic.ai/events/comptia-ai-fundamentals-training-for-high-school
+ -teachers
+URL:https://www.naaic.ai/events/comptia-ai-fundamentals-training-for-high
+ -school-teachers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-generative-ai-and-ai-agents@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260629T150000Z
+DTEND:20260629T160000Z
+SUMMARY:IBM SkillsBuild: Generative AI and AI Agents
+LOCATION:Virtual
+DESCRIPTION:A beginner-friendly\, 4-week journey from AI fundamentals to 
+ advanced agents. Master prompt engineering\, explore RAG\, and complete a
+  capstone project to earn an IBM SkillsBuild credential in Generative AI.
+ \nAll dates: June 29 – July 26\, 2026\nSign up or watch: https://skills
+ .yourlearning.ibm.com/activity/PLAN-BA198C182B22?ngo-id=0302&utm_campaign
+ =aca-2Q26COHagentENG-naaic\nDetails: https://www.naaic.ai/events/ibm-skil
+ lsbuild-generative-ai-and-ai-agents
+URL:https://www.naaic.ai/events/ibm-skillsbuild-generative-ai-and-ai-agen
+ ts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-applied-ai-agents-chatbots-rag@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260622T150000Z
+DTEND:20260622T160000Z
+SUMMARY:IBM SkillsBuild: Applied AI Agents\, Chatbots & RAG
+LOCATION:Virtual
+DESCRIPTION:Ready to build intelligent systems? Dive into Agentic AI and 
+ Retrieval-Augmented Generation (RAG). Learn to design autonomous agents a
+ nd dynamic chatbots in this 4-week course for those with foundational AI 
+ knowledge.\nAll dates: June 22 – July 19\, 2026\nSign up or watch: http
+ s://skills.yourlearning.ibm.com/activity/PLAN-9B64A53AE4C3?ngo-id=0423&ut
+ m_campaign=aca-2Q26COHragENG-NAAIC\nDetails: https://www.naaic.ai/events/
+ ibm-skillsbuild-applied-ai-agents-chatbots-rag
+URL:https://www.naaic.ai/events/ibm-skillsbuild-applied-ai-agents-chatbot
+ s-rag
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice---ksa-framework-updates@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260619T170000Z
+DTEND:20260619T180000Z
+SUMMARY:Community of Practice - KSA Report Updates
+LOCATION:Zoom
+DESCRIPTION:Join us for a Community of Practice session on updates to the
+  Applied AI KSA Framework\, where we’ll review new competencies\, discu
+ ss workforce alignment\, and answer questions to support colleges in stre
+ ngthening their AI programs.\nSign up or watch: https://mdc-edu.zoom.us/m
+ eeting/register/UlCJeM0FRZ2wll4o2roeGg\nDetails: https://www.naaic.ai/eve
+ nts/community-of-practice---ksa-framework-updates
+URL:https://www.naaic.ai/events/community-of-practice---ksa-framework-upd
+ ates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-advanced-python-machine-learning@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260608T150000Z
+DTEND:20260608T160000Z
+SUMMARY:IBM SkillsBuild: Advanced Python & Machine Learning
+LOCATION:Virtual
+DESCRIPTION:Level up your data skills! Learn Python fundamentals\, NumPy\
+ , and Pandas to perform data wrangling and EDA. Build supervised and unsu
+ pervised ML models and explore AutoAI tools in this practical 4-week lear
+ ning plan.\nAll dates: June 8 – July 05\, 2026\nSign up or watch: https
+ ://skills.yourlearning.ibm.com/activity/PLAN-A5B060AF6769?ngo-id=0423&utm
+ _campaign=aca-2Q26COHpythonENG-NAAIC\nDetails: https://www.naaic.ai/event
+ s/ibm-skillsbuild-advanced-python-machine-learning
+URL:https://www.naaic.ai/events/ibm-skillsbuild-advanced-python-machine-l
+ earning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-council-artificial-intelligence-essentials-aie-training@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260529T160000Z
+DTEND:20260529T200000Z
+SUMMARY:EC-Council Artificial Intelligence Essentials (AIE) Training
+LOCATION:Virtual
+DESCRIPTION:Master the fundamentals of AI on May 29 with EC-Council. This
+  free faculty training includes a full AIE resource bundle: eBook\, labs\
+ , and exam voucher. Limited to 200 pre-approved seats. Don't miss out\, g
+ ain the tools to bring AI credentials to your classroom!\nSign up or watc
+ h: https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=BmhisP_Ok0OCH
+ vmj5maJO20y7ga_QsNMtSvUARYwbuJUQ1JMQUxWN0YzUFBMSTVHV0hWNzQwRUgxUC4u\nDeta
+ ils: https://www.naaic.ai/events/ec-council-artificial-intelligence-essen
+ tials-aie-training
+URL:https://www.naaic.ai/events/ec-council-artificial-intelligence-essent
+ ials-aie-training
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-intel-content-for-no-code-agentic-ai@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260528T160000Z
+DTEND:20260528T170000Z
+SUMMARY:Info Session: Intel Content for No-Code Agentic AI
+LOCATION:Zoom
+DESCRIPTION:The National Applied AI Consortium (NAAIC)\, in partnership w
+ ith Intel\, hosted an informational session introducing brand-new curricu
+ lum assets focused on No-Code Agentic AI.\nSign up or watch: https://mdc-
+ edu.zoom.us/meeting/register/Fqc20l0pTKuH7SrcTQd1uQ\nDetails: https://www
+ .naaic.ai/events/info-session-intel-content-for-no-code-agentic-ai
+URL:https://www.naaic.ai/events/info-session-intel-content-for-no-code-ag
+ entic-ai
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-integrating-aws-builder-center-into-your-applied-ai-curr
+ iculum@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260527T170000Z
+DTEND:20260527T180000Z
+SUMMARY:Info Session: Introducing AWS Builder Center to Community College
+ s
+LOCATION:Zoom
+DESCRIPTION:Join NAAIC and AWS for a faculty-focused look at the AWS Buil
+ der Center. Discover 330+ free courses in GenAI & Cloud to enhance your s
+ yllabus\, join expert "Spaces\," and help students build professional por
+ tfolios.\nSign up or watch: https://mdc-edu.zoom.us/meeting/register/x9mB
+ 5jLpQbeZ9Zkditg_tw\nDetails: https://www.naaic.ai/events/info-session-int
+ egrating-aws-builder-center-into-your-applied-ai-curriculum
+URL:https://www.naaic.ai/events/info-session-integrating-aws-builder-cent
+ er-into-your-applied-ai-curriculum
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-prompt-craft-and-ai-interaction@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260525T150000Z
+DTEND:20260525T160000Z
+SUMMARY:IBM SkillsBuild: Prompt Craft and AI Interaction
+LOCATION:Virtual
+DESCRIPTION:Master prompt engineering to generate high-quality AI outputs
+ . This 4-week hands-on learning plan covers design\, optimization\, and e
+ thics\, helping you integrate Generative AI into professional workflows w
+ hile earning digital credentials.\nAll dates: May 25 – June 21\, 2026\n
+ Sign up or watch: https://skills.yourlearning.ibm.com/activity/PLAN-C0A92
+ 03AE8AD?ngo-id=0302&utm_campaign=aca-2Q26COHpromptl2ENG-naaic\nDetails: h
+ ttps://www.naaic.ai/events/ibm-skillsbuild-prompt-craft-and-ai-interactio
+ n
+URL:https://www.naaic.ai/events/ibm-skillsbuild-prompt-craft-and-ai-inter
+ action
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-building-the-ai-talent-pipeline-with-cisco-networking-ac
+ ademy@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260521T170000Z
+DTEND:20260521T180000Z
+SUMMARY:Info Session: Building the AI Talent Pipeline with Cisco Networki
+ ng Academy
+LOCATION:Zoom
+DESCRIPTION:Join NAAIC & Cisco to explore how Networking Academy’s no-c
+ ost AI\, networking\, and cyber courses empower community colleges. Learn
+  about the "Apply AI" series and teacher resources designed to build a st
+ rong talent pipeline.\nSign up or watch: https://mdc-edu.zoom.us/meeting/
+ register/PRC0QbwETDyHe3JkUYn_uQ\nDetails: https://www.naaic.ai/events/inf
+ o-session-building-the-ai-talent-pipeline-with-cisco-networking-academy
+URL:https://www.naaic.ai/events/info-session-building-the-ai-talent-pipel
+ ine-with-cisco-networking-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:discover-ibm-skillsbuild-naaics-new-strategic-partnership@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260519T160000Z
+DTEND:20260519T170000Z
+SUMMARY:IBM & NAAIC Info Session: A Comprehensive Approach to AI Educatio
+ n through IBM SkillsBuild
+LOCATION:Zoom
+DESCRIPTION:Join NAAIC and IBM for an info session on our new IBM SkillsB
+ uild collaboration! Learn how to integrate free AI courses\, industry-ali
+ gned curriculum\, and digital credentials into academic programs to prepa
+ re students for high-demand AI careers.\nSign up or watch: https://mdc-ed
+ u.zoom.us/meeting/register/7FfH0xwbSUui_26ienc1LA\nDetails: https://www.n
+ aaic.ai/events/discover-ibm-skillsbuild-naaics-new-strategic-partnership
+URL:https://www.naaic.ai/events/discover-ibm-skillsbuild-naaics-new-strat
+ egic-partnership
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:genai-and-microsoft-copilot-training-for-community-college-faculty-an
+ d-staff-101-102-may@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260515T200000Z
+DTEND:20260515T210000Z
+SUMMARY:GenAI and Microsoft Copilot Training for Community College Facult
+ y and Staff (101 & 102)
+LOCATION:Online
+DESCRIPTION:Two-part series of instructor-led webinars developed by Micro
+ soft to provide college faculty and staff with a practical introduction t
+ o Generative AI and Microsoft Copilot. These training sessions cover ethi
+ cal AI use\, effective prompting\, and real-world applications.\nAll date
+ s: Session 101: 5/15/26 & Session 102: 5/19/26\nDetails: https://www.naai
+ c.ai/events/genai-and-microsoft-copilot-training-for-community-college-fa
+ culty-and-staff-101-102-may
+URL:https://www.naaic.ai/events/genai-and-microsoft-copilot-training-for-
+ community-college-faculty-and-staff-101-102-may
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice---ai-in-manufacturing@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260514T170000Z
+DTEND:20260514T180000Z
+SUMMARY:Community of Practice - AI in Manufacturing
+LOCATION:Zoom
+DESCRIPTION:Community of Practice session with the National Center for Ne
+ xt Generation Manufacturing and the Advanced Manufacturing Technical Educ
+ ation Collaborative\, exploring how AI and advanced manufacturing are sha
+ ping workforce pathways.\nSign up or watch: https://us06web.zoom.us/meeti
+ ng/register/bT2pLs-xRB2K7PvlNymEtA#/registration\nDetails: https://www.na
+ aic.ai/events/community-of-practice---ai-in-manufacturing
+URL:https://www.naaic.ai/events/community-of-practice---ai-in-manufacturi
+ ng
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-skillsbuild-elevate-education-with-ai-webinar@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260513T150000Z
+DTEND:20260513T160000Z
+SUMMARY:IBM SkillsBuild: Elevate Education with AI Webinar
+LOCATION:Virtual
+DESCRIPTION:Master prompt engineering in this one-hour webinar\, Elevate 
+ Education with AI. Learn to use LLMs and prompt templates to personalize 
+ learning\, boost student engagement\, and streamline administrative tasks
+  for a more efficient classroom.\nSign up or watch: https://skills.yourle
+ arning.ibm.com/activity/PLAN-46F05557CA35?ngo-id=0423&utm_campaign=open-2
+ Q26WEBelevateENG-NAAIC\nDetails: https://www.naaic.ai/events/ibm-skillsbu
+ ild-elevate-education-with-ai-webinar
+URL:https://www.naaic.ai/events/ibm-skillsbuild-elevate-education-with-ai
+ -webinar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:googles-generative-ai-leader-training-and-certification-may-2026@naai
+ c.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260508T140000Z
+DTEND:20260508T203000Z
+SUMMARY:Google's Generative AI Leader Training and Certification
+LOCATION:Online
+DESCRIPTION:This is a complimentary\, two-day online training designed to
+  prepare community high school teachers and college faculty for the Googl
+ e Generative AI Leader certification.\nAll dates: 5/8/26 & 5/15/26\nSign 
+ up or watch: https://forms.office.com/r/WJ8nFkcSt8\nDetails: https://www.
+ naaic.ai/events/googles-generative-ai-leader-training-and-certification-m
+ ay-2026
+URL:https://www.naaic.ai/events/googles-generative-ai-leader-training-and
+ -certification-may-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-azure-ai-900-training-april-may-2026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260430T130000Z
+DTEND:20260430T190000Z
+SUMMARY:Microsoft Azure AI-900 Training
+LOCATION:Online
+DESCRIPTION:Two-day online program that prepares college faculty to teach
+  AI-900: Microsoft Azure AI Fundamentals certification. Delivered by Blac
+ k Dog Black Cat\, training includes Microsoft Learn for Educators resourc
+ es\, hands-on labs\, exam vouchers\, and ongoing support.\nAll dates: 04/
+ 30/2026 - 05/07/2026\nSign up or watch: https://forms.cloud.microsoft/r/f
+ 9Y4gmVGAK\nDetails: https://www.naaic.ai/events/microsoft-azure-ai-900-tr
+ aining-april-may-2026
+URL:https://www.naaic.ai/events/microsoft-azure-ai-900-training-april-may
+ -2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice---ai-in-business@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260424T170000Z
+DTEND:20260424T180000Z
+SUMMARY:Community of Practice - AI in Business
+LOCATION:Zoom
+DESCRIPTION:Join us for a Community of Practice session on AI in Business
+  to build on insights from our recent webinar. We’ll explore real-world
+  use cases\, answer questions\, and share strategies for incorporating AI
+ -driven business concepts into teaching.\nSign up or watch: https://mdc-e
+ du.zoom.us/meeting/register/IuYvMZXGTgySB3cXXMv02w\nDetails: https://www.
+ naaic.ai/events/community-of-practice---ai-in-business
+URL:https://www.naaic.ai/events/community-of-practice---ai-in-business
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:advancing-ai-education-together-an-ec-council-naaic-partnership-deep-
+ dive@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260423T160000Z
+DTEND:20260423T170000Z
+SUMMARY:Advancing AI Education Together: An EC‑Council & NAAIC Partners
+ hip Deep Dive
+LOCATION:Zoom
+DESCRIPTION:Join NAAIC & EC-Council on April 23 to learn how to access fr
+ ee turnkey curriculum\, labs\, and 4 new industry certifications (AIE\, C
+ AIPM\, COASP\, CRAGE) through EC-Council's "Adopt. Defend. Govern." frame
+ work. Empower your faculty and students today!\nSign up or watch: https:/
+ /mdc-edu.zoom.us/meeting/register/6TSK0T8iRJSvrQzzEr7Mig\nDetails: https:
+ //www.naaic.ai/events/advancing-ai-education-together-an-ec-council-naaic
+ -partnership-deep-dive
+URL:https://www.naaic.ai/events/advancing-ai-education-together-an-ec-cou
+ ncil-naaic-partnership-deep-dive
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:genai-and-microsoft-copilot-training-for-community-college-faculty-an
+ d-staff-101-102-april@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260416T210000Z
+DTEND:20260416T220000Z
+SUMMARY:GenAI and Microsoft Copilot Training for Community College Facult
+ y and Staff (101 & 102)
+LOCATION:Online
+DESCRIPTION:Two-part series of instructor-led webinars developed by Micro
+ soft to provide college faculty and staff with a practical introduction t
+ o Generative AI and Microsoft Copilot. These training sessions cover ethi
+ cal AI use\, effective prompting\, and real-world applications.\nAll date
+ s: Session 101: 4/16/26 & Session 102: Multiple dates\nDetails: https://w
+ ww.naaic.ai/events/genai-and-microsoft-copilot-training-for-community-col
+ lege-faculty-and-staff-101-102-april
+URL:https://www.naaic.ai/events/genai-and-microsoft-copilot-training-for-
+ community-college-faculty-and-staff-101-102-april
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:comptia-ai-essentials-and-ai-prompting-essentials-training-for-high-s
+ chool-teachers@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260407T190000Z
+DTEND:20260407T200000Z
+SUMMARY:CompTIA AI Training for High School Teachers
+LOCATION:Self-paced Online
+DESCRIPTION:Free\, self-paced online training program for HIGH SCHOOL TEA
+ CHERS to earn CompTIA AI Essentials and AI Prompting Essentials credentia
+ ls. The program aims to equip 100 teachers with AI knowledge and skills t
+ o integrate AI concepts into their teaching in high school.\nAll dates: 4
+ /7/26 to 5/29/26\nSign up or watch: https://forms.office.com/Pages/Respon
+ sePage.aspx?id=BmhisP_Ok0OCHvmj5maJO20y7ga_QsNMtSvUARYwbuJUOElPWTQwNzlWVE
+ Q3WVBSTlpXT0hZMFlEQi4u\nDetails: https://www.naaic.ai/events/comptia-ai-e
+ ssentials-and-ai-prompting-essentials-training-for-high-school-teachers
+URL:https://www.naaic.ai/events/comptia-ai-essentials-and-ai-prompting-es
+ sentials-training-for-high-school-teachers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-in-business-a-faculty-primer-for-community-college@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260403T160000Z
+DTEND:20260403T173000Z
+SUMMARY:AI in Business: A Faculty Primer for Community College
+LOCATION:Zoom
+DESCRIPTION:This introductory webinar provides a practical survey of AI i
+ n Business and its growing impact.\nSign up or watch: https://mdc-edu.zoo
+ m.us/webinar/register/WN_7FdLxdKAQvK8TrnEqrkXRg\nDetails: https://www.naa
+ ic.ai/events/ai-in-business-a-faculty-primer-for-community-college
+URL:https://www.naaic.ai/events/ai-in-business-a-faculty-primer-for-commu
+ nity-college
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:genai-and-microsoft-copilot-training-for-community-college-faculty-an
+ d-staff-101-102-march@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260320T130000Z
+DTEND:20260320T140000Z
+SUMMARY:GenAI and Microsoft Copilot Training for Community College Facult
+ y and Staff (101 & 102)
+LOCATION:Online
+DESCRIPTION:Two-part series of instructor-led webinars developed by Micro
+ soft to provide college faculty and staff with a practical introduction t
+ o Generative AI and Microsoft Copilot. These training sessions cover ethi
+ cal AI use\, effective prompting\, and real-world applications.\nAll date
+ s: Session 101: 3/20/26 & Session 102: Multiple Dates\nDetails: https://w
+ ww.naaic.ai/events/genai-and-microsoft-copilot-training-for-community-col
+ lege-faculty-and-staff-101-102-march
+URL:https://www.naaic.ai/events/genai-and-microsoft-copilot-training-for-
+ community-college-faculty-and-staff-101-102-march
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-meeting-todays-workforce-demand-with-the-google-ai-profe
+ ssional-certificate@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260305T190000Z
+DTEND:20260305T200000Z
+SUMMARY:Info Session: Meeting Today’s Workforce Demand with the Google 
+ AI Professional Certificate
+LOCATION:Zoom
+DESCRIPTION:Boost student employability with the Google AI Professional C
+ ertificate. Bridge the "fluency gap" as students build 20+ real-world pro
+ jects from data viz to no-code "vibe coding." Learn how you can use the G
+ oogle AI Accelerator to empower your campus today!\nSign up or watch: htt
+ ps://mdc-edu.zoom.us/meeting/register/2brnAPg7TaS3htuaTcf_nA\nDetails: ht
+ tps://www.naaic.ai/events/info-session-meeting-todays-workforce-demand-wi
+ th-the-google-ai-professional-certificate
+URL:https://www.naaic.ai/events/info-session-meeting-todays-workforce-dem
+ and-with-the-google-ai-professional-certificate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-assisted-teaching-with-github-a-faculty-workshop-series@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260303T170000Z
+DTEND:20260303T183000Z
+SUMMARY:AI-Assisted Teaching with GitHub: A Faculty Workshop Series
+LOCATION:Virtual
+DESCRIPTION:Explore AI-assisted teaching with GitHub in this free four-pa
+ rt faculty workshop series. No technical background required\, learn how 
+ tools like GitHub\, Spark\, and Copilot can support teaching\, collaborat
+ ion\, and curriculum development across any discipline.\nAll dates: 3/3\,
+  3/10\, 3/17 & 3/31/26\nSign up or watch: https://forms.office.com/Pages/
+ ResponsePage.aspx?id=BmhisP_Ok0OCHvmj5maJO20y7ga_QsNMtSvUARYwbuJUNklBVVpI
+ MTFMWUNRSVZVU002RVNOUjUzNS4u\nDetails: https://www.naaic.ai/events/ai-ass
+ isted-teaching-with-github-a-faculty-workshop-series
+URL:https://www.naaic.ai/events/ai-assisted-teaching-with-github-a-facult
+ y-workshop-series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naaic-ai-summit-2026@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260219T140000Z
+DTEND:20260219T220000Z
+SUMMARY:NAAIC AI Summit 2026
+LOCATION:Miami Dade College
+DESCRIPTION:The NAAIC AI Summit\, hosted by Miami Dade College\, is desig
+ ned for faculty and administrators\, industry practitioners and policymak
+ ers interested in building the U.S. AI workforce pipeline through communi
+ ty colleges.\nAll dates: 2/19/26 & 2/20/26\nSign up or watch: https://www
+ .naaic.ai/naaic-ai-summit-2026-recap\nDetails: https://www.naaic.ai/event
+ s/naaic-ai-summit-2026
+URL:https://www.naaic.ai/events/naaic-ai-summit-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:designing-for-depth-inspiring-student-thinking-in-an-ai-world@naaic.a
+ i
+DTSTAMP:20261118T073307Z
+DTSTART:20260218T180000Z
+DTEND:20260218T220000Z
+SUMMARY:Designing for Depth: Inspiring Student Thinking in an AI World
+LOCATION:AI Center at Miami Dade College
+DESCRIPTION:This in-person\, complimentary workshop led by Google focuses
+  on modernizing curriculum to ensure AI supports student thinking. Partic
+ ipants will learn to identify assignments at risk of AI bypass and use Ge
+ mini to redesign tasks that prioritize the learning process.\nSign up or 
+ watch: https://forms.office.com/pages/responsepage.aspx?id=BmhisP_Ok0OCHv
+ mj5maJO_4IUmBMLcNBnYj5f1wgJZRUOUZIVVAyRzM5VU4wRUVGQjRQSzA5M1VEUS4u&route=
+ shorturl\nDetails: https://www.naaic.ai/events/designing-for-depth-inspir
+ ing-student-thinking-in-an-ai-world
+URL:https://www.naaic.ai/events/designing-for-depth-inspiring-student-thi
+ nking-in-an-ai-world
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice---ai-in-healthcare@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260213T180000Z
+DTEND:20260213T190000Z
+SUMMARY:Community of Practice - AI in Healthcare
+LOCATION:Zoom
+DESCRIPTION:Join us for a Community of Practice session on AI in Healthca
+ re to continue the conversation from our recent training. We’ll discuss
+  applications\, share ideas\, and explore ways faculty can integrate heal
+ thcare-focused AI concepts into their programs.\nSign up or watch: https:
+ //mdc-edu.zoom.us/meeting/register/XeRg6deuSB2XeoEmj2ZIdg\nDetails: https
+ ://www.naaic.ai/events/community-of-practice---ai-in-healthcare
+URL:https://www.naaic.ai/events/community-of-practice---ai-in-healthcare
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-training-ai-in-healthcare-a-faculty-primer-for-community-colleges@
+ naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260206T170000Z
+DTEND:20260206T183000Z
+SUMMARY:AI in Healthcare: A Faculty Primer for Community Colleges
+LOCATION:Zoom
+DESCRIPTION:This introductory webinar provides a practical survey of AI i
+ n Healthcare and its growing impact on healthcare.\nSign up or watch: htt
+ ps://mdc-edu.zoom.us/webinar/register/WN_2X8CTfQ6QJKbQ7F4FL3HKQ\nDetails:
+  https://www.naaic.ai/events/ai-training-ai-in-healthcare-a-faculty-prime
+ r-for-community-colleges
+URL:https://www.naaic.ai/events/ai-training-ai-in-healthcare-a-faculty-pr
+ imer-for-community-colleges
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:generative-ai-and-microsoft-copilot-training-for-community-college-fa
+ culty-and-staff-february@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260204T170000Z
+DTEND:20260204T180000Z
+SUMMARY:GenAI and Microsoft Copilot Training for Community College Facult
+ y and Staff (101 & 102)
+LOCATION:Online
+DESCRIPTION:Custom series of instructor-led webinars developed by Microso
+ ft to provide college faculty and staff with a practical introduction to 
+ Generative AI and Microsoft Copilot. These training sessions cover ethica
+ l AI use\, effective prompting\, and real-world applications.\nAll dates:
+  Session 101: 2/4/26 & Session 102: Multiple Dates\nDetails: https://www.
+ naaic.ai/events/generative-ai-and-microsoft-copilot-training-for-communit
+ y-college-faculty-and-staff-february
+URL:https://www.naaic.ai/events/generative-ai-and-microsoft-copilot-train
+ ing-for-community-college-faculty-and-staff-february
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-teaching-with-github-github-spark-copilot@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260127T190000Z
+DTEND:20260127T200000Z
+SUMMARY:Info Session: Teaching with GitHub\, GitHub Spark & Copilot
+LOCATION:Zoom
+DESCRIPTION:Explore how GitHub\, GitHub Spark\, and Copilot can support t
+ eaching and faculty workflows—no coding required. Join this non-technic
+ al info session on January 27 to prepare for upcoming hands-on GitHub tra
+ ining.\nSign up or watch: https://mdc-edu.zoom.us/meeting/register/uIaoQy
+ hcSIWP5f7T7YUvRQ\nDetails: https://www.naaic.ai/events/info-session-teach
+ ing-with-github-github-spark-copilot
+URL:https://www.naaic.ai/events/info-session-teaching-with-github-github-
+ spark-copilot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-intel-ai-global-impact-festival@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260123T170000Z
+DTEND:20260123T180000Z
+SUMMARY:Info Session: Intel AI Global Impact Festival
+LOCATION:Zoom
+DESCRIPTION:Join NAAIC and Intel on January 23 for an info session on the
+  Intel AI Global Impact Festival. Learn how to guide students through the
+  2026 competition\, judging criteria\, and free Intel tools to support AI
+  Changemakers.\nSign up or watch: https://mdc-edu.zoom.us/meeting/registe
+ r/HEN6Hi_RRzqCHmgpINoOaQ\nDetails: https://www.naaic.ai/events/info-sessi
+ on-intel-ai-global-impact-festival
+URL:https://www.naaic.ai/events/info-session-intel-ai-global-impact-festi
+ val
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-azure-ai-900-training@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260123T140000Z
+DTEND:20260123T200000Z
+SUMMARY:Microsoft Azure AI-900 Training
+LOCATION:Teams
+DESCRIPTION:A two-day online training that prepares community college fac
+ ulty to teach the AI-900: Microsoft Azure AI Fundamentals certification.\
+ nAll dates: 1/23/26 & 1/30/26\nSign up or watch: https://forms.office.com
+ /r/f9Y4gmVGAK\nDetails: https://www.naaic.ai/events/microsoft-azure-ai-90
+ 0-training
+URL:https://www.naaic.ai/events/microsoft-azure-ai-900-training
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-learn-more-about-ai-user-an-ai-literacy-curriculum-witho
+ ut-coding-or-math@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260121T180000Z
+DTEND:20260121T190000Z
+SUMMARY:Info Session: Learn more about AI User\, an AI Literacy Curriculu
+ m without coding or math
+LOCATION:Zoom
+DESCRIPTION:Join us for an information session detailing the AI User trai
+ ning curriculum\, developed by the Technology for Effective and Efficient
+  Learning (TEEL) Lab at Carnegie Mellon University (CMU).\nSign up or wat
+ ch: https://mdc-edu.zoom.us/meeting/register/5F20I67oRYGuxAx_kDtrNw\nDeta
+ ils: https://www.naaic.ai/events/info-session-learn-more-about-ai-user-an
+ -ai-literacy-curriculum-without-coding-or-math
+URL:https://www.naaic.ai/events/info-session-learn-more-about-ai-user-an-
+ ai-literacy-curriculum-without-coding-or-math
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:googles-generative-ai-leader-training-and-certification-january-2026@
+ naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260116T150000Z
+DTEND:20260116T213000Z
+SUMMARY:Google's Generative AI Leader Training and Certification
+LOCATION:Online
+DESCRIPTION:This is a complimentary\, two-day online training designed to
+  prepare community college faculty for the Google Generative AI Leader ce
+ rtification.\nAll dates: 1/16/26 & 1/23/26\nSign up or watch: https://for
+ ms.office.com/r/WJ8nFkcSt8\nDetails: https://www.naaic.ai/events/googles-
+ generative-ai-leader-training-and-certification-january-2026
+URL:https://www.naaic.ai/events/googles-generative-ai-leader-training-and
+ -certification-january-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:generative-ai-and-microsoft-copilot-training-for-community-college-fa
+ culty-and-staff@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20260115T190000Z
+DTEND:20260115T200000Z
+SUMMARY:GenAI and Microsoft Copilot Training for Community College Facult
+ y and Staff (101 & 102)
+LOCATION:Online
+DESCRIPTION:Two-part series of instructor-led webinars developed by Micro
+ soft to provide college faculty and staff with a practical introduction t
+ o Generative AI and Microsoft Copilot. These training sessions cover ethi
+ cal AI use\, effective prompting\, and real-world applications.\nAll date
+ s: Session 101: 1/15/26 & Session 102: Multiple dates\nDetails: https://w
+ ww.naaic.ai/events/generative-ai-and-microsoft-copilot-training-for-commu
+ nity-college-faculty-and-staff
+URL:https://www.naaic.ai/events/generative-ai-and-microsoft-copilot-train
+ ing-for-community-college-faculty-and-staff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-using-linkedin-to-navigate-the-ai-driven-labor-market@na
+ aic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251118T170000Z
+DTEND:20251118T180000Z
+SUMMARY:Info Session: Using LinkedIn to Navigate the AI-Driven Labor Mark
+ et
+LOCATION:Zoom
+DESCRIPTION:This session helps community college faculty and staff use Li
+ nkedIn’s labor-market insights and learning tools to identify emerging 
+ AI skills\, explore skilling paths\, and guide students with AI-powered j
+ ob search and profile strategies.\nSign up or watch: https://mdc-edu.zoom
+ .us/meeting/register/oP2ywmt9Rt2j1SyFFxbJ2Q\nDetails: https://www.naaic.a
+ i/events/info-session-using-linkedin-to-navigate-the-ai-driven-labor-mark
+ et
+URL:https://www.naaic.ai/events/info-session-using-linkedin-to-navigate-t
+ he-ai-driven-labor-market
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intro-to-generative-ai-and-microsoft-copilot-for-staff-november@naaic
+ .ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251114T200000Z
+DTEND:20251114T210000Z
+SUMMARY:Intro to Generative AI and Microsoft Copilot for Staff
+LOCATION:Virtual
+DESCRIPTION:Introductory session of Generative AI and Microsoft Copilot f
+ or community college staff\, covering ethical use\, prompting techniques\
+ , and hands-on integration into daily work.\nAll dates: 11/14/25 & 11/18/
+ 25\nDetails: https://www.naaic.ai/events/intro-to-generative-ai-and-micro
+ soft-copilot-for-staff-november
+URL:https://www.naaic.ai/events/intro-to-generative-ai-and-microsoft-copi
+ lot-for-staff-november
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intro-to-generative-ai-and-microsoft-copilot-for-faculty-and-staff@na
+ aic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251114T180000Z
+DTEND:20251114T190000Z
+SUMMARY:Intro to Generative AI and Microsoft Copilot for Faculty
+LOCATION:Virtual
+DESCRIPTION:Introductory session of Generative AI and Microsoft Copilot f
+ or community college faculty\, covering ethical use\, prompting technique
+ s\, and hands-on integration into daily work.\nAll dates: 11/14/25 & 11/1
+ 8/25\nDetails: https://www.naaic.ai/events/intro-to-generative-ai-and-mic
+ rosoft-copilot-for-faculty-and-staff
+URL:https://www.naaic.ai/events/intro-to-generative-ai-and-microsoft-copi
+ lot-for-faculty-and-staff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice---naaic-and-next-generation-manufacturing-colla
+ boration@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251107T180000Z
+DTEND:20251107T190000Z
+SUMMARY:Community of Practice - AI in Manufacturing
+LOCATION:Zoom
+DESCRIPTION:Community of Practice session with the National Center for Ne
+ xt Generation Manufacturing\, exploring how AI and advanced manufacturing
+  are shaping workforce pathways.\nSign up or watch: https://us06web.zoom.
+ us/meeting/register/WHY9QGDcRT6Pck8CsWUyBg\nDetails: https://www.naaic.ai
+ /events/community-of-practice---naaic-and-next-generation-manufacturing-c
+ ollaboration
+URL:https://www.naaic.ai/events/community-of-practice---naaic-and-next-ge
+ neration-manufacturing-collaboration
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:generative-ai-and-microsoft-copilot-training-for-community-college-st
+ aff-november@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251105T230000Z
+DTEND:20251106T000000Z
+SUMMARY:Generative AI and Microsoft Copilot Training for Community Colleg
+ e Staff
+LOCATION:Teams
+DESCRIPTION:Custom series of instructor-led webinars developed by Microso
+ ft to provide community college staff with a practical introduction to Ge
+ nerative AI and Microsoft Copilot. These training sessions cover ethical 
+ AI use\, effective prompting\, and real-world applications.\nAll dates: 1
+ 1/05/25 & 11/06/25\nDetails: https://www.naaic.ai/events/generative-ai-an
+ d-microsoft-copilot-training-for-community-college-staff-november
+URL:https://www.naaic.ai/events/generative-ai-and-microsoft-copilot-train
+ ing-for-community-college-staff-november
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:generative-ai-and-microsoft-copilot-training-for-community-college-fa
+ culty-november@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251105T210000Z
+DTEND:20251105T220000Z
+SUMMARY:Generative AI and Microsoft Copilot Training for Community Colleg
+ e Faculty
+LOCATION:Teams
+DESCRIPTION:Custom series of instructor-led webinars developed by Microso
+ ft to provide community college faculty with a practical introduction to 
+ Generative AI and Microsoft Copilot. These training sessions cover ethica
+ l AI use\, effective prompting\, and real-world applications.\nAll dates:
+  11/05/25 & 11/06/25\nDetails: https://www.naaic.ai/events/generative-ai-
+ and-microsoft-copilot-training-for-community-college-faculty-november
+URL:https://www.naaic.ai/events/generative-ai-and-microsoft-copilot-train
+ ing-for-community-college-faculty-november
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:generative-ai-and-microsoft-copilot-training-for-community-college-st
+ aff-october@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251024T200000Z
+DTEND:20251024T210000Z
+SUMMARY:Generative AI and Microsoft Copilot Training for Community Colleg
+ e Staff
+LOCATION:Teams
+DESCRIPTION:Custom series of instructor-led webinars developed by Microso
+ ft to provide community college staff with a practical introduction to Ge
+ nerative AI and Microsoft Copilot. These training sessions cover ethical 
+ AI use\, effective prompting\, and real-world applications.\nAll dates: 1
+ 0/24/25 & 10/28/25\nDetails: https://www.naaic.ai/events/generative-ai-an
+ d-microsoft-copilot-training-for-community-college-staff-october
+URL:https://www.naaic.ai/events/generative-ai-and-microsoft-copilot-train
+ ing-for-community-college-staff-october
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:generative-ai-and-microsoft-copilot-training-for-community-college-fa
+ culty-october@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251024T180000Z
+DTEND:20251024T190000Z
+SUMMARY:Generative AI and Microsoft Copilot Training for Community Colleg
+ e Faculty
+LOCATION:Teams
+DESCRIPTION:Custom series of instructor-led webinars developed by Microso
+ ft to provide community college faculty with a practical introduction to 
+ Generative AI and Microsoft Copilot. These training sessions cover ethica
+ l AI use\, effective prompting\, and real-world applications.\nAll dates:
+  10/24/25 & 10/28/25\nDetails: https://www.naaic.ai/events/generative-ai-
+ and-microsoft-copilot-training-for-community-college-faculty-october
+URL:https://www.naaic.ai/events/generative-ai-and-microsoft-copilot-train
+ ing-for-community-college-faculty-october
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-in-manufacturing-a-faculty-primer-for-community-colleges@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251024T160000Z
+DTEND:20251024T173000Z
+SUMMARY:AI in Manufacturing: A Faculty Primer for Community Colleges
+LOCATION:Zoom
+DESCRIPTION:This introductory webinar provides a practical survey of AI i
+ n manufacturing and its growing impact on advanced manufacturing.\nSign u
+ p or watch: https://mdc-edu.zoom.us/webinar/register/WN_QhXvLONfTN-BF6jpc
+ oA5gQ\nDetails: https://www.naaic.ai/events/ai-in-manufacturing-a-faculty
+ -primer-for-community-colleges
+URL:https://www.naaic.ai/events/ai-in-manufacturing-a-faculty-primer-for-
+ community-colleges
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-ai-practitioner-faculty-training@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251024T160000Z
+DTEND:20251024T180000Z
+SUMMARY:AWS AI Practitioner Faculty Training
+LOCATION:Virtual
+DESCRIPTION:The AWS AI Practitioner Faculty Training is a comprehensive p
+ rogram designed to prepare community faculty members for the AWS Certifie
+ d AI Practitioner certification through four sessions of practical applic
+ ations and responsible AI integration.\nAll dates: 10/24\, 10/31\, 11/7 &
+  11/14\nSign up or watch: https://forms.office.com/r/6hvZemFL7A\nDetails:
+  https://www.naaic.ai/events/aws-ai-practitioner-faculty-training
+URL:https://www.naaic.ai/events/aws-ai-practitioner-faculty-training
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-autonomous-solutions-with-automation-anywhere@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251023T160000Z
+DTEND:20251023T170000Z
+SUMMARY:Info Session: Autonomous Solutions with Automation Anywhere
+LOCATION:Zoom
+DESCRIPTION:Learn how Automation Anywhere’s AI-powered platform is help
+ ing institutions streamline operations\, reduce administrative burden\, a
+ nd prepare students in Agentic Process Automation (APA) through its Acade
+ mic Alliance program.\nSign up or watch: https://mdc-edu.zoom.us/meeting/
+ register/-9CAmzOfQm-TfmpJZg787A\nDetails: https://www.naaic.ai/events/inf
+ o-session-autonomous-solutions-with-automation-anywhere
+URL:https://www.naaic.ai/events/info-session-autonomous-solutions-with-au
+ tomation-anywhere
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intro-to-generative-ai-and-microsoft-copilot-for-staff-october@naaic.
+ ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251017T170000Z
+DTEND:20251017T180000Z
+SUMMARY:Intro to Generative AI and Microsoft Copilot for Staff
+LOCATION:Virtual
+DESCRIPTION:Introductory session of Generative AI and Microsoft Copilot f
+ or community college staff\, covering ethical use\, prompting techniques\
+ , and hands-on integration into daily work.\nAll dates: 10/17/25 & 10/21/
+ 25\nDetails: https://www.naaic.ai/events/intro-to-generative-ai-and-micro
+ soft-copilot-for-staff-october
+URL:https://www.naaic.ai/events/intro-to-generative-ai-and-microsoft-copi
+ lot-for-staff-october
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:introduction-to-generative-ai-and-microsoft-copilot-for-faculty-and-s
+ taff---october@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251016T170000Z
+DTEND:20251016T180000Z
+SUMMARY:Intro to Generative AI and Microsoft Copilot for Faculty
+LOCATION:Virtual
+DESCRIPTION:Introductory session of Generative AI and Microsoft Copilot f
+ or community college faculty\, covering ethical use\, prompting technique
+ s\, and hands-on integration into daily work.\nAll dates: 10/16/25 & 10/2
+ 1/25\nDetails: https://www.naaic.ai/events/introduction-to-generative-ai-
+ and-microsoft-copilot-for-faculty-and-staff---october
+URL:https://www.naaic.ai/events/introduction-to-generative-ai-and-microso
+ ft-copilot-for-faculty-and-staff---october
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-googles-ai-for-education-accelerator@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251014T160000Z
+DTEND:20251014T170000Z
+SUMMARY:Info Session: Google's AI for Education Accelerator
+LOCATION:Zoom
+DESCRIPTION:Join this info session to learn how over +200 universities an
+ d colleges are already leveraging Google's AI for Education Accelerator r
+ esources to help students\, faculty\, and staff use Google AI solutions a
+ nd how your institution can be part of this initiative.\nSign up or watch
+ : https://mdc-edu.zoom.us/meeting/register/hdoJBD6HQGmNgkOQ3BfqWg\nDetail
+ s: https://www.naaic.ai/events/info-session-googles-ai-for-education-acce
+ lerator
+URL:https://www.naaic.ai/events/info-session-googles-ai-for-education-acc
+ elerator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-ai-pathways-info-session@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251007T180000Z
+DTEND:20251007T190000Z
+SUMMARY:Info Session: AWS AI Pathways
+LOCATION:Zoom
+DESCRIPTION:NAAIC and AWS have introduced the Generative AI Learning Path
+ way\, a free multi-course program with applied learning events and AWS Ge
+ nAI tools. The session will outline curriculum options for all skill leve
+ ls.\nSign up or watch: https://mdc-edu.zoom.us/meeting/register/rgf7X4q5Q
+ fSbSF4_Bx2M1g\nDetails: https://www.naaic.ai/events/aws-ai-pathways-info-
+ session
+URL:https://www.naaic.ai/events/aws-ai-pathways-info-session
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-generative-ai-leader-training-and-certification@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20251003T140000Z
+DTEND:20251003T203000Z
+SUMMARY:Google's Generative AI Leader Training and Certification
+LOCATION:Online
+DESCRIPTION:This is a complimentary\, two-day online training designed to
+  prepare community college faculty for the Google Generative AI Leader ce
+ rtification.\nAll dates: 10/3/25 & 10/10/25\nSign up or watch: https://fo
+ rms.office.com/r/WJ8nFkcSt8\nDetails: https://www.naaic.ai/events/google-
+ generative-ai-leader-training-and-certification
+URL:https://www.naaic.ai/events/google-generative-ai-leader-training-and-
+ certification
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:introduction-to-generative-ai-and-microsoft-copilot-for-faculty-and-s
+ taff@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20250926T170000Z
+DTEND:20250926T180000Z
+SUMMARY:Intro to Generative AI and Microsoft Copilot for Staff
+LOCATION:Virtual
+DESCRIPTION:Introductory session of Generative AI and Microsoft Copilot f
+ or community college staff\, covering ethical use\, prompting techniques\
+ , and hands-on integration into daily work.\nAll dates: 09/26/25 & 09/30/
+ 25\nSign up or watch: https://forms.office.com/r/ZY3aEEUqvg\nDetails: htt
+ ps://www.naaic.ai/events/introduction-to-generative-ai-and-microsoft-copi
+ lot-for-faculty-and-staff
+URL:https://www.naaic.ai/events/introduction-to-generative-ai-and-microso
+ ft-copilot-for-faculty-and-staff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice---knowledge-skills-and-abilities-review@naaic.a
+ i
+DTSTAMP:20261118T073307Z
+DTSTART:20250926T160000Z
+DTEND:20250926T170000Z
+SUMMARY:Community of Practice - Knowledge and Skills for Applied AI degre
+ e
+LOCATION:Zoom
+DESCRIPTION:Community of Practice session focused on unveiling the first-
+ ever national Knowledge and Skills framework for an Associate degree in A
+ pplied AI.\nSign up or watch: https://mdc-edu.zoom.us/meeting/register/da
+ z-eOBnS3GV-EaTm_eC_w\nDetails: https://www.naaic.ai/events/community-of-p
+ ractice---knowledge-skills-and-abilities-review
+URL:https://www.naaic.ai/events/community-of-practice---knowledge-skills-
+ and-abilities-review
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intro-to-generative-ai-and-microsoft-copilot-for-faculty-september-20
+ 25@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20250925T170000Z
+DTEND:20250925T180000Z
+SUMMARY:Intro to Generative AI and Microsoft Copilot for Faculty
+LOCATION:Virtual
+DESCRIPTION:Introductory session of Generative AI and Microsoft Copilot f
+ or community college faculty\, covering ethical use\, prompting technique
+ s\, and hands-on integration into daily work.\nAll dates: 09/25/25 & 09/3
+ 0/25\nSign up or watch: https://forms.office.com/r/ZY3aEEUqvg\nDetails: h
+ ttps://www.naaic.ai/events/intro-to-generative-ai-and-microsoft-copilot-f
+ or-faculty-september-2025
+URL:https://www.naaic.ai/events/intro-to-generative-ai-and-microsoft-copi
+ lot-for-faculty-september-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-skill-builder-free-training-certification-resources-for-students@
+ naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20250918T160000Z
+DTEND:20250918T170000Z
+SUMMARY:Info Session: AWS Skill Builder
+LOCATION:Zoom
+DESCRIPTION:Info session led by AWS Academy to provide community colleges
+  with an overview of AWS Skill Builder and how to leverage its free 1-yea
+ r subscription.\nDetails: https://www.naaic.ai/events/aws-skill-builder-f
+ ree-training-certification-resources-for-students
+URL:https://www.naaic.ai/events/aws-skill-builder-free-training-certifica
+ tion-resources-for-students
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arm-education-resources-for-teaching-learning-enablement@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20250910T160000Z
+DTEND:20250910T170000Z
+SUMMARY:Arm Education: Resources for Teaching & Learning Enablement
+LOCATION:Zoom
+DESCRIPTION:Details: https://www.naaic.ai/events/arm-education-resources-
+ for-teaching-learning-enablement
+URL:https://www.naaic.ai/events/arm-education-resources-for-teaching-lear
+ ning-enablement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:info-session-google-clouds-generative-ai-leader-training@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20250909T160000Z
+DTEND:20250909T170000Z
+SUMMARY:Info Session: Google Cloud’s Generative AI Leader Training
+LOCATION:Zoom
+DESCRIPTION:Details: https://www.naaic.ai/events/info-session-google-clou
+ ds-generative-ai-leader-training
+URL:https://www.naaic.ai/events/info-session-google-clouds-generative-ai-
+ leader-training
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-ai-pathways-webinar@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20250715T160000Z
+DTEND:20250715T170000Z
+SUMMARY:AWS AI Pathways Info Webinar
+LOCATION:Zoom
+DESCRIPTION:Details: https://www.naaic.ai/events/aws-ai-pathways-webinar
+URL:https://www.naaic.ai/events/aws-ai-pathways-webinar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-azure-ai-900-training-july-2025@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART;VALUE=DATE:20250711
+DTEND;VALUE=DATE:20250712
+SUMMARY:Microsoft Azure AI-900 Training / July 2025
+LOCATION:
+DESCRIPTION:All dates: 07/11/2025 - 07/18/2025\nDetails: https://www.naai
+ c.ai/events/microsoft-azure-ai-900-training-july-2025
+URL:https://www.naaic.ai/events/microsoft-azure-ai-900-training-july-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-academy-webinar@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20250624T180000Z
+DTEND:20250624T190000Z
+SUMMARY:OpenAI Academy Webinar
+LOCATION:Zoom
+DESCRIPTION:Details: https://www.naaic.ai/events/openai-academy-webinar
+URL:https://www.naaic.ai/events/openai-academy-webinar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice---faculty-lightning-rounds@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20250516T170000Z
+DTEND:20250516T180000Z
+SUMMARY:Community of Practice - Faculty Lightning Rounds
+LOCATION:Zoom
+DESCRIPTION:Details: https://www.naaic.ai/events/community-of-practice---
+ faculty-lightning-rounds
+URL:https://www.naaic.ai/events/community-of-practice---faculty-lightning
+ -rounds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-msle-foundational-ai-bootcamp@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART;VALUE=DATE:20250410
+DTEND;VALUE=DATE:20250411
+SUMMARY:Microsoft MSLE Foundational AI Bootcamp
+LOCATION:
+DESCRIPTION:Details: https://www.naaic.ai/events/microsoft-msle-foundatio
+ nal-ai-bootcamp
+URL:https://www.naaic.ai/events/microsoft-msle-foundational-ai-bootcamp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-conference-2025@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20250409T140000Z
+DTEND:20250409T220000Z
+SUMMARY:Annual AI Conference 2025
+LOCATION:Houston\, TX
+DESCRIPTION:All dates: 04/09/2025 - 04/11/2025\nDetails: https://www.naai
+ c.ai/events/annual-conference-2025
+URL:https://www.naaic.ai/events/annual-conference-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-career-dreamer@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20250402T180000Z
+DTEND:20250402T190000Z
+SUMMARY:Google Career Dreamer
+LOCATION:Zoom
+DESCRIPTION:Details: https://www.naaic.ai/events/google-career-dreamer
+URL:https://www.naaic.ai/events/google-career-dreamer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice---microsoft@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20250214T180000Z
+DTEND:20250214T190000Z
+SUMMARY:Community of Practice - Microsoft
+LOCATION:Zoom
+DESCRIPTION:Details: https://www.naaic.ai/events/community-of-practice---
+ microsoft
+URL:https://www.naaic.ai/events/community-of-practice---microsoft
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intel-ai-fluency-training@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART;VALUE=DATE:20250214
+DTEND;VALUE=DATE:20250215
+SUMMARY:Intel AI Fluency Training
+LOCATION:Virtual
+DESCRIPTION:All dates: 02/14/2025 - 04/04/2025\nDetails: https://www.naai
+ c.ai/events/intel-ai-fluency-training
+URL:https://www.naaic.ai/events/intel-ai-fluency-training
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-info-session@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20241210T170000Z
+DTEND:20241210T180000Z
+SUMMARY:AWS AI Practitioner Info Session - Dec 2024
+LOCATION:Virtual
+DESCRIPTION:Details: https://www.naaic.ai/events/aws-info-session
+URL:https://www.naaic.ai/events/aws-info-session
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:community-of-practice---kick-off@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART;VALUE=DATE:20241122
+DTEND;VALUE=DATE:20241123
+SUMMARY:Community of Practice - Kick off
+LOCATION:
+DESCRIPTION:Details: https://www.naaic.ai/events/community-of-practice---
+ kick-off
+URL:https://www.naaic.ai/events/community-of-practice---kick-off
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grow-with-google@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20241114T200000Z
+DTEND:20241114T210000Z
+SUMMARY:Grow with Google Info Session
+LOCATION:Zoom
+DESCRIPTION:Details: https://www.naaic.ai/events/grow-with-google
+URL:https://www.naaic.ai/events/grow-with-google
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-azure-ai-900-training-november-2024@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART;VALUE=DATE:20241108
+DTEND;VALUE=DATE:20241109
+SUMMARY:Microsoft Azure AI-900 Training / November 2024
+LOCATION:Teams
+DESCRIPTION:Details: https://www.naaic.ai/events/microsoft-azure-ai-900-t
+ raining-november-2024
+URL:https://www.naaic.ai/events/microsoft-azure-ai-900-training-november-
+ 2024
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naaic-info-session@naaic.ai
+DTSTAMP:20261118T073307Z
+DTSTART:20241016T190000Z
+DTEND:20241016T200000Z
+SUMMARY:NAAIC Introductory Info Session
+LOCATION:Zoom
+DESCRIPTION:Details: https://www.naaic.ai/events/naaic-info-session
+URL:https://www.naaic.ai/events/naaic-info-session
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
