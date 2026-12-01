@@ -99,25 +99,19 @@ def failure_report(problems: str, run_url: str) -> str:
         what = ("The website was read, but putting the calendar online or saving the record of it "
                 "did not work. This is usually a passing problem at GitHub: if the next run "
                 "(within 3 hours) works, nothing needs doing.")
-    return f"""\
-The events calendar could not be updated from naaic.ai.
-
-**Nothing is broken for the people who subscribe:** they keep seeing the calendar from the last
-run that worked. It will stay that way until a run works again.
-
-{what}
-
-**What to do**
-
-- If the message mentions a page that could not be fetched, the website may have been down for a
-  moment. Wait for the next run (every 3 hours). If it works, close this issue.
-- If it keeps failing, or says a date could not be read, or that there are far fewer events, the
-  events pages on naaic.ai have most likely been changed or redesigned. Someone who can program
-  needs to update the reader; the README explains how.
-- If events really were removed from the website, run the job by hand with
-  "Publish even if many events disappeared" ticked (see the README).
-
-Each further failed run adds a comment here. Close this issue once a run has worked again.
-
-Details of this run: {run_url}
-"""
+    return "\n\n".join([
+        "The events calendar could not be updated from naaic.ai.",
+        "**Nothing is broken for the people who subscribe:** they keep seeing the calendar from "
+        "the last run that worked. It will stay that way until a run works again.",
+        what,
+        "**What to do**",
+        "- If the message mentions a page that could not be fetched, the website may have been "
+        "down for a moment. Wait for the next run (every 3 hours). If it works, close this issue.\n"
+        "- If it keeps failing, or says a date could not be read, or that there are far fewer "
+        "events, the events pages on naaic.ai have most likely been changed or redesigned. "
+        "Someone who can program needs to update the reader; the README explains how.\n"
+        "- If events really were removed from the website, run the job by hand with "
+        "\"Publish even if many events disappeared\" ticked (see the README).",
+        "Each further failed run adds a comment here. Close this issue once a run has worked again.",
+        f"Details of this run: {run_url}",
+    ]) + "\n"

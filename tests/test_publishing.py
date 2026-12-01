@@ -138,6 +138,13 @@ def test_check_fails_with_a_lowered_threshold(folders, events):
     assert publish.main(["check", "--max-drop", "-0.5"]) == 1
 
 
+def test_check_fails_on_purpose_when_asked(folders, events, capsys):
+    write_build(folders / "out", events)
+    assert publish.main(["check", "--test-failure", "--record-to", str(folders / "record")]) == 1
+    assert "made to fail on purpose, as a test" in capsys.readouterr().err
+    assert not (folders / "github-output").exists() and not (folders / "record").exists()
+
+
 def test_report_quotes_the_problems_in_plain_words(tmp_path, capsys):
     problems = tmp_path / "problems.txt"
     problems.write_text("Build failed; nothing written. 1 problem(s) reading naaic.ai:\n"
@@ -145,7 +152,7 @@ def test_report_quotes_the_problems_in_plain_words(tmp_path, capsys):
     assert publish.main(["report", "--run-url", "https://example.org/run/1", "--problems", str(problems)]) == 0
     body = capsys.readouterr().out
     assert "> could not read the date of /events/x" in body.replace(">   ", "> ")
-    assert "last\nrun that worked" in body and "https://example.org/run/1" in body
+    assert "the last run that worked" in body and "https://example.org/run/1" in body
 
 
 def test_report_without_problems_says_the_publishing_step_failed():
