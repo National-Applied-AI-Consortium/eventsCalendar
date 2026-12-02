@@ -1,0 +1,194 @@
+# Reads naaic.ai every 3 hours and publishes the calendar on GitHub Pages when it changed.
+#
+# On main (the schedule, or "Run workflow" by hand):
+#   build -> deploy (only if something changed) -> record (commit published/) ;
+#   report (opens or comments on an issue if anything failed) ; keep-alive.
+# On a pull request: only the build job runs (tests, build, guardrail, publish-or-not
+# decision). Nothing is deployed, committed or reported.
+name: Publish the calendar
+
+on:
+  schedule:
+    - cron: "17 */3 * * *" # every 3 hours, at 17 past (UTC); the top of the hour is often delayed
+  workflow_dispatch:
+    inputs:
+      accept_drop:
+        description: "Publish even if many events disappeared (only after checking the website)"
+        type: boolean
+        default: false
+      test_failure:
+        description: "Test: make this run fail on purpose (nothing is published; the failure issue is opened)"
+        type: boolean
+        default: false
+  pull_request:
+
+permissions: {}
+
+# One run at a time per branch: a run on main waits for the one before it, so two runs never
+# deploy or commit at once. Pull request runs replace each other.
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    outputs:
+      publish: ${{ steps.check.outputs.publish }}
+    steps:
+      # The branch tip, not the commit the run started from, so the comparison sees the record
+      # committed by a run that finished while this one was waiting.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref }}
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
+
+      - name: Run the tests
+        run: uv run pytest
+
+      - name: Read the website and write the files
+        run: uv run build.py 2> "$RUNNER_TEMP/problems.txt" || { cat "$RUNNER_TEMP/problems.txt" >&2; exit 1; }
+
+      - name: Decide whether to publish (and stop if far fewer events)
+        id: check
+        env:
+          ACCEPT_DROP: ${{ inputs.accept_drop }}
+          TEST_FAILURE: ${{ inputs.test_failure }}
+        run: |
+          args=(check --record-to "$RUNNER_TEMP/record")
+          if [ "$ACCEPT_DROP" = true ]; then args+=(--accept-drop); fi
+          if [ "$TEST_FAILURE" = true ]; then args+=(--test-failure); fi
+          uv run publish.py "${args[@]}" 2>> "$RUNNER_TEMP/problems.txt" \
+            || { cat "$RUNNER_TEMP/problems.txt" >&2; exit 1; }
+
+      - name: List the files to publish
+        run: ls -l out/ && echo "$(find out/events -type f | wc -l) event files in out/events/"
+
+      - name: Keep what went wrong, for the failure issue
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: problems
+          path: ${{ runner.temp }}/problems.txt
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Package the website for GitHub Pages
+        if: steps.check.outputs.publish == 'true'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: out/
+
+      - name: Keep the new record, to commit once published
+        if: steps.check.outputs.publish == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: record
+          path: ${{ runner.temp }}/record/
+          retention-days: 7
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # Commits published/ so the repo keeps a dated record of what the website said.
+  # A push with the workflow's own token starts no workflow run, and this workflow does not
+  # run on push at all, so the commit cannot start a loop.
+  record:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: record
+          path: published/
+
+      - name: Commit the record of what was published
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add published/
+          if git diff --cached --quiet; then echo "The record is already up to date."; exit 0; fi
+          git commit -m "Record the calendar published on $(date -u '+%Y-%m-%d %H:%M UTC')" -m "$RUN_URL"
+          for _ in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
+
+  # Opens an issue, or comments on the one already open, when any job above failed.
+  report:
+    needs: [build, deploy, record]
+    if: failure() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
+
+      - name: Get what went wrong
+        continue-on-error: true # missing when the build worked and a later job failed
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: problems
+          path: ${{ runner.temp }}
+
+      - name: Open or update the failure issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: The events calendar was not updated
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          uv run publish.py report --run-url "$RUN_URL" --problems "$RUNNER_TEMP/problems.txt" > "$RUNNER_TEMP/body.md"
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 200 --json number,title \
+            --jq 'map(select(.title == env.TITLE)) | .[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file "$RUNNER_TEMP/body.md"
+          fi
+
+  # GitHub turns off a public repo's schedules after 60 days without activity, and the events
+  # may not change for that long. Enabling the workflow again on every run keeps it on.
+  keep-alive:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Keep the schedule switched on
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/publish.yml/enable"

@@ -8,16 +8,19 @@ from pathlib import Path
 from .calendar_file import calendar_file, event_file
 from .event import Event
 from .events_json import events_json
+from .page import subscribe_page
 
 CALENDAR_FILE = "naaic-events.ics"
 EVENTS_JSON = "events.json"
+PAGE = "index.html"
 
 
 def output_files(events: list[Event], now: dt.datetime, base_url: str) -> dict[str, bytes]:
     """Every published file by its path under the output folder."""
     if not base_url.endswith("/"):
         raise ValueError(f"the base address must end with '/': {base_url}")
-    files = {CALENDAR_FILE: calendar_file(events, now, base_url), EVENTS_JSON: events_json(events)}
+    files = {CALENDAR_FILE: calendar_file(events, now, base_url), EVENTS_JSON: events_json(events),
+             PAGE: subscribe_page(base_url, CALENDAR_FILE)}
     for ev in events:
         files[f"events/{ev.slug}.ics"] = event_file(ev, now, base_url)
     return files

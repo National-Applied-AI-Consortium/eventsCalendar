@@ -40,7 +40,7 @@ def test_events_json_is_byte_identical_between_runs(site):
 
 def test_output_files_are_the_calendar_file_events_json_and_one_event_file_each(site):
     files = output_files(read_events(site), NOW, build.BASE_URL)
-    assert set(files) == {"naaic-events.ics", "events.json", *(f"events/{s}.ics" for s in SAVED_EVENTS)}
+    assert set(files) == {"naaic-events.ics", "events.json", "index.html", *(f"events/{s}.ics" for s in SAVED_EVENTS)}
 
 
 def test_base_address_must_end_with_a_slash(site):

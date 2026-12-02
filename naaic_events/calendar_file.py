@@ -27,8 +27,8 @@ def calendar_file(events: list[Event], now: dt.datetime, base_url: str) -> bytes
         f"X-WR-CALNAME:{escape(CALENDAR_NAME)}",
         f"NAME:{escape(CALENDAR_NAME)}",
         "X-WR-TIMEZONE:America/New_York",
-        "REFRESH-INTERVAL;VALUE=DURATION:P1D",
-        "X-PUBLISHED-TTL:P1D",
+        "REFRESH-INTERVAL;VALUE=DURATION:PT3H",
+        "X-PUBLISHED-TTL:PT3H",
     ]
     body = [line for ev in events for line in vevent(ev, now, base_url)]
     return _calendar(header + body)
