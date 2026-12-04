@@ -23,7 +23,7 @@ d8eb25e40262ffa8747b24fe7523baa12010247a2d0969aa3d7967baa768d293  events/aws-ai-
 8df58d3f23e35ac6c6867b2d7fe0529320fecfa1cfe1f468b3f7ff778e06e431  events/aws-ai-practitioner-training-oct-2026.ics
 4a0c25f6d72337c3eeadaf210240e76f5cd52110194a4c2ad61054c676fcf04a  events/aws-info-session.ics
 987fcad2d1a9c535e0b524fa84c153a2acb92c1095e5293defbde3f1a3f512d3  events/aws-skill-builder-free-training-certification-resources-for-students.ics
-4fe4679180f6af3143a0418d6a78f8a11fbef76c3b880735d889d003c0f1dea3  events/build-an-ai-assisted-analytics-workflow-explore-explain-and-validate-with-copilots.ics
+96582decde26c46378a11f4b60e16fefcb5a223a365ca7603253d67832a3e711  events/build-an-ai-assisted-analytics-workflow-explore-explain-and-validate-with-copilots.ics
 b6a4f0639f7f8a1d6814ecfd385712795e2269f67245292ec71daa1f7b3602a2  events/community-of-practice---ai-in-business.ics
 723909b0dfb35bef57d02ab2babbd927019b6ff9f41a0fb04e7530371d9634de  events/community-of-practice---ai-in-healthcare.ics
 c7115f2ab6712c726cdc372f065533a739138542d291184e20ee54a17a249d9d  events/community-of-practice---ai-in-manufacturing-2.ics
@@ -40,7 +40,8 @@ b1829292de9ab810421b9a59f66f9b875bd684ec21cad118ae760ce0fffce746  events/communi
 caa9faccf08caecfaaadda59d9bf6b8825db0bf59d0e5b4d898a887a633ba87b  events/community-of-practice-naaic-opportunities-for-high-school-educators.ics
 1536fd1b66ab80fa3d1cd8416089c3f0131ba4e2667bd631fc1bc6c9dc419250  events/community-of-practice-when-and-how-to-start-talking-to-students-about-ai.ics
 5f0ae0d3ecf539bd2e4686be6241d54d9ff2cc999e48e011b223d43be5005328  events/comptia-ai-essentials-and-ai-prompting-essentials-training-for-high-school-teachers.ics
-3912ba9acfb50a6e07e1144911d82dc3d5a8c9aa7a0473dec54c4f28d6ae893f  events/comptia-ai-fundamentals-for-high-school-and-college-jan2027.ics
+2213fc0059843770fd31ae1dc755abd2b4634d8eb0e796be96703afa732cf067  events/comptia-ai-fundamentals-for-high-school-and-college-faculty-jan2027-2.ics
+eb1f663f6b14f426a135907b06786fa2707e29a7e710c316f703d5fc93b1b978  events/comptia-ai-fundamentals-for-high-school-and-college-jan2027.ics
 60dea4e1831dde9c4f390af35f79d2673d25c0dcf0fdcb7d0765de7e3be147af  events/comptia-ai-fundamentals-for-high-school-and-college-oct.ics
 8bf67ca09bc4be3f3fde2e95da271684afab02bba063090ef68fc026be5ef119  events/comptia-ai-fundamentals-training-for-high-school-teachers.ics
 6e04e02812dd9c5589af0bab9b4ea070b0021a182adc052e385fd3b389c469a6  events/curriculum-deep-dives-with-day-of-ai-august-2026.ics
@@ -51,12 +52,12 @@ d835eb5ea3af344c51b56eaac053d936016df65b5d12d557c30aeeaab16d654d  events/discove
 53bdc6dafe61f1b54bcb1ef662dcbc4bafc2396aefdda1dd7dcf9a26bde8a228  events/ec-council-artificial-intelligence-essentials-aie-training.ics
 cf8166b3ad471e5d0ddb89bae2acf0bfb70b2997badffbbbf1e733d6e9c7dc56  events/expanding-ai-and-cloud-education-opportunities-with-oracle-sgke0.ics
 efa356e1afeb09ff685578048923cd62b8facab2015950c87f8d9b255589f635  events/exploring-ai-education-opportunities-with-dell-technologies.ics
-6be5e290ae6187a1ec10589eb73bd79b7864477a8dbcd9ee4dc5a567d06940a3  events/genai-and-microsoft-copilot-training-for-community-college-faculty-101-102-feb2027.ics
+c73c4db8176f12796cd53dc0963a9283fb1916862d29db958149bb83f09f45be  events/genai-and-microsoft-copilot-training-for-community-college-faculty-101-102-feb2027.ics
 0774f802db529e8e606031197c46dfdc6f890d80eecd067e279c0cc76a2222f3  events/genai-and-microsoft-copilot-training-for-community-college-faculty-101-102-oct-2026.ics
 c45f1d5ee5815555fdb40c8348706fb05f2fac58b2765a99f08b4237dbdc2e7c  events/genai-and-microsoft-copilot-training-for-community-college-faculty-and-staff-101-102-april.ics
 88c093854c80d369a6a999abe91993a91d8f78d0e73b913164c1a2a955b97536  events/genai-and-microsoft-copilot-training-for-community-college-faculty-and-staff-101-102-march.ics
 70efb860b6038fbf16f12933333838302f43f101c9ab1edd39ee502b110d4ebd  events/genai-and-microsoft-copilot-training-for-community-college-faculty-and-staff-101-102-may.ics
-8c66569371422d631a9e24be26787f6c79645becf073607617d0f290201ae5f1  events/genai-and-microsoft-copilot-training-for-community-college-staff-101-102-feb2027.ics
+bd931240db660739e5c538fac9bcd11891d0577cb4491cbd568aa7c5de5a59c2  events/genai-and-microsoft-copilot-training-for-community-college-staff-101-102-feb2027.ics
 7161ac59efe2d9ce2bbafd206817e482e3c6474ce04272b227829beef7fb1356  events/genai-and-microsoft-copilot-training-for-community-college-staff-101-102-oct-2026.ics
 f590ab529e09d39e428d89b7e29d30c710b46ad178d97dd4dbff6d8114ecfc57  events/generative-ai-and-microsoft-copilot-training-for-community-college-faculty-and-staff-february.ics
 3fdbca942f219090f276710285223b05e8f06813b9eaac140da5edc67f58560c  events/generative-ai-and-microsoft-copilot-training-for-community-college-faculty-and-staff.ics
@@ -114,7 +115,7 @@ ea320f7de150714e413244505510d4e92521fca4161d113ac69f0cbd9effd2db  events/microso
 bdd9c387916cde05187d1cfbfa79289c6e68b74e17fd385fbbeddddc1e1b1d8b  events/microsoft-azure-ai-900-training-july-2025.ics
 073f6c588db7b85c947a0cbf66a26e8776aad9e458af71f7fda4a1573c47be35  events/microsoft-azure-ai-900-training-november-2024.ics
 854afc0323d18d0ac82d99c4f08467e88b63e2baf71a253508bc5710f3fd70de  events/microsoft-azure-ai-900-training.ics
-97013049f0bb8d0b216b9b4d2cb00b37d099c1ba2bdcc35b654cf039e3482bba  events/microsoft-copilot-agents-workshop-for-community-college-faculty-jan2027.ics
+309b07e96c682ece7a2ee9bea373091e287683400ab598bc5fbfaea42030f91f  events/microsoft-copilot-agents-workshop-for-community-college-faculty-jan2027.ics
 91757253f0acaef274a2a97259fa0f072389933b00e003d5d45976ddf5cec592  events/microsoft-copilot-agents-workshop-for-community-college-faculty-nov-2026.ics
 6b962ddf89f6c4aa9f7e036ccc2a4b697ff2e3d9769be9b5aff116cf28953a19  events/microsoft-copilot-agents-workshop-for-community-college-faculty-sep-2026.ics
 62801e708d0ff33bc26a35bea45a4b67c75d4d7747df615ff67d920a2e16d466  events/microsoft-copilot-agents-workshop-for-community-college-faculty.ics
@@ -125,8 +126,8 @@ bdd9c387916cde05187d1cfbfa79289c6e68b74e17fd385fbbeddddc1e1b1d8b  events/microso
 119b6071db17840c67391c3ece02f1aa1d9e59054bf70a56b786314cb0532b39  events/national-ai-summit.ics
 20ffde98e308ad4b536a8c8617ebd2d229f68fba2cbd8b30adc7c9bd0a20bed3  events/openai-academy-webinar.ics
 91ce8b74b54ba9b81db4088b37308092a75539d0ca9be77ee2d7dd9fde9e9a0a  events/strategies-for-teaching-ai-readiness-with-aiedu-fall-2026.ics
-e8861ca1a7dce2f8f57369ec0a272fa76327bd73014045d1bb5b46e8308dcdb6  events/strategies-for-teaching-ai-readiness-with-aiedu-spring-2027.ics
-7765db79e0f6308cb3cc0ab8269991114a3f3f934ae2341be755cfdc1a55f8c3  events/teaching-ai-in-high-school-with-minecraft-education-featured-speaker-julie-manley-senior-education-product-manager-with-minecraft-education.ics
-0bb15243bb94bda40a8c8007dd723db62a1c6088f59247e0a297dd29402a1ce9  events.json
+c0bef3f0195518b2162c2476096aa79d3259aa0f441e9bd74660d84b98f86d52  events/strategies-for-teaching-ai-readiness-with-aiedu-spring-2027.ics
+9e001be724629150d4ab07ad1b6dbfc1bffe973d2554059f1b21802049faf0e9  events/teaching-ai-in-high-school-with-minecraft-education-featured-speaker-julie-manley-senior-education-product-manager-with-minecraft-education.ics
+0e955ac33aa3f6ba92bc0f9993a10385abb989824bb338cdb8bc130d8be92310  events.json
 c6f7680aab45a13a577adec23956a9be1c438a1af587f1dd619c339a318b84b5  index.html
-086990637a3a4f0c88489f9071df68daec59e15acf7f60db541d4ff6eca69cde  naaic-events.ics
+7780678751249a0ce15193d8235480c7db80db36a0a54c9c73c695b6d4134685  naaic-events.ics
