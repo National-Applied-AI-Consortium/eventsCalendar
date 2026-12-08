@@ -2766,8 +2766,8 @@
   "time_zone": "America/New_York",
   "end_assumed": true,
   "location": "Zoom",
-  "link": "https://mdc-edu.zoom.us/meeting/register/WvJ3v05ST8OwOvUSrolWxg",
-  "link_label": "Register",
+  "link": "",
+  "link_label": "",
   "summary": "Join NAAIC and Dell Technologies to explore how our new partnership can support AI education through innovative technologies, educational resources, and hands-on learning opportunities.",
   "tags": [
    "College",
