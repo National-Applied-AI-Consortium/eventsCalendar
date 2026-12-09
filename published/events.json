@@ -376,11 +376,8 @@
   "location": "Zoom",
   "link": "https://www.youtube.com/watch?v=VYavo-vVk_k",
   "link_label": "Recording",
-  "summary": "Community of Practice session focused on unveiling the first-ever national Knowledge and Skills framework for an Associate degree in Applied AI.",
-  "tags": [
-   "College",
-   "Community of Practice"
-  ]
+  "summary": "",
+  "tags": []
  },
  {
   "slug": "introduction-to-generative-ai-and-microsoft-copilot-for-faculty-and-staff",

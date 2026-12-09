@@ -31,7 +31,7 @@ c7115f2ab6712c726cdc372f065533a739138542d291184e20ee54a17a249d9d  events/communi
 c1ceac9b73c4e199d115ed292e369495af4c3ce23d2045a905d54276f8b9025a  events/community-of-practice---faculty-lightning-rounds.ics
 5b036b998005824352d099918df5de9f644101c1a78487a30f901589cc6115ee  events/community-of-practice---interactive-course-design-walkthrough-for-responsible-ai-alternative-grading.ics
 d44ef567f868f8405a4dbf0807b04afc4bbf9bcc6954a97c592ec0c990093062  events/community-of-practice---kick-off.ics
-638b952b7e22707b5d34e3eac809b8329e6fde2d201ae66556863edcb0cca834  events/community-of-practice---knowledge-skills-and-abilities-review.ics
+28ec14be8ef5a8eefc7a868cfed91a9b429811aa1dd6a5b0664b25e0807a0299  events/community-of-practice---knowledge-skills-and-abilities-review.ics
 203144b7ed6750e52baab82b89c66776f794d98fea1d4c361ec29b48f779827a  events/community-of-practice---ksa-framework-updates.ics
 b308c3433fdaf3ce96c5705a8cf84f1f5740582670aaed2f974d4564c7b3fc77  events/community-of-practice---microsoft.ics
 309af5326d956cd0aae9db024e72705ebd434ee5db5957fd1af0d4adf17480d3  events/community-of-practice---naaic-and-next-generation-manufacturing-collaboration.ics
@@ -128,6 +128,6 @@ bdd9c387916cde05187d1cfbfa79289c6e68b74e17fd385fbbeddddc1e1b1d8b  events/microso
 91ce8b74b54ba9b81db4088b37308092a75539d0ca9be77ee2d7dd9fde9e9a0a  events/strategies-for-teaching-ai-readiness-with-aiedu-fall-2026.ics
 c0bef3f0195518b2162c2476096aa79d3259aa0f441e9bd74660d84b98f86d52  events/strategies-for-teaching-ai-readiness-with-aiedu-spring-2027.ics
 9e001be724629150d4ab07ad1b6dbfc1bffe973d2554059f1b21802049faf0e9  events/teaching-ai-in-high-school-with-minecraft-education-featured-speaker-julie-manley-senior-education-product-manager-with-minecraft-education.ics
-7b3fe1ecfaacd9fe5aa7913cf2f9f00014b15f1a4f1bb5f3e2042923a99f6382  events.json
+65565e6338e808bdd91c3667cb23c60d8d28afd316bd4bff1e2193458a23fba3  events.json
 c6f7680aab45a13a577adec23956a9be1c438a1af587f1dd619c339a318b84b5  index.html
-09497723353250f744902817702fd23fa307070eff24350f7f8968e5ad490999  naaic-events.ics
+061759a79ac31cc8f3d547b7407eae18de1ef82659dbc5113a1d5ecc6ede2417  naaic-events.ics
