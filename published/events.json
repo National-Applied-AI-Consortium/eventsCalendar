@@ -2788,8 +2788,8 @@
   "time_zone": "America/New_York",
   "end_assumed": true,
   "location": "Zoom",
-  "link": "https://mdc-edu.zoom.us/j/81263089081",
-  "link_label": "Register",
+  "link": "",
+  "link_label": "",
   "summary": "Join NAAIC and Oracle to discover educational resources, professional development opportunities, and AI and cloud computing tools available to support community college faculty and students.",
   "tags": [
    "College",
