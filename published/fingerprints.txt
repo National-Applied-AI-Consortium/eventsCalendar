@@ -107,7 +107,7 @@ fa8b88460d76947dbd5a4864b547b1f2724fe83f8a7e2a74ecdde002b1a1e4a5  events/intro-t
 70849f49bda6979353d835e05c776ea85226fac3f5219e95da619f060117a776  events/intro-to-generative-ai-and-microsoft-copilot-for-staff-november.ics
 8758286c9910ce290f412b34cee6236b3cb61c3135e92c3ced4593a768a9b208  events/intro-to-generative-ai-and-microsoft-copilot-for-staff-october.ics
 d8cddd48e41771db5fa8ecf588544c4d33390db3c8329dc4565397d5015bf962  events/introduction-to-generative-ai-and-microsoft-copilot-for-faculty-and-staff---october.ics
-1427331729e724d7fa4e9b727aa9db3c13a64948c93eae40253ab731f9896473  events/introduction-to-generative-ai-and-microsoft-copilot-for-faculty-and-staff.ics
+85c7c1307e63c72fdce616cb488637029c5937846410f2d1670081f596e6fcd8  events/introduction-to-generative-ai-and-microsoft-copilot-for-faculty-and-staff.ics
 91794e60651818c5f4f7ebd03f133739a5c5e9644ae5972173235f6952552469  events/knowledge-pillars-ai-certifications-teacher-academy-nov-2026.ics
 25d734c7c2f696dc33eeea8b5eda0ece297835dc8f04ed85416fe855498eb228  events/knowledge-pillars-ai-certifications-teacher-academy-sep-2026.ics
 1ed4645bd08032160875f49250a9e751326edd0f3b57ba1de7b11bd94d6a2f40  events/knowledge-pillars-ai-certifications-teacher-academy.ics
@@ -128,6 +128,6 @@ bdd9c387916cde05187d1cfbfa79289c6e68b74e17fd385fbbeddddc1e1b1d8b  events/microso
 91ce8b74b54ba9b81db4088b37308092a75539d0ca9be77ee2d7dd9fde9e9a0a  events/strategies-for-teaching-ai-readiness-with-aiedu-fall-2026.ics
 c0bef3f0195518b2162c2476096aa79d3259aa0f441e9bd74660d84b98f86d52  events/strategies-for-teaching-ai-readiness-with-aiedu-spring-2027.ics
 9e001be724629150d4ab07ad1b6dbfc1bffe973d2554059f1b21802049faf0e9  events/teaching-ai-in-high-school-with-minecraft-education-featured-speaker-julie-manley-senior-education-product-manager-with-minecraft-education.ics
-20258378d9f5229d543683c0ac26b9df9d9fa52b624581c2a187f84c178aed95  events.json
+3103271598c65a32d0de2e721ace376c8b48e95ce1c65a341c4af1996e84599e  events.json
 c6f7680aab45a13a577adec23956a9be1c438a1af587f1dd619c339a318b84b5  index.html
-e469e684420ce5efa1a84d73f085e7635da655f1b29b50bcd473d18039468ad5  naaic-events.ics
+ce454289502fd956f614555ebbe74a4b856cd152ed24a0d38ae7edbd53d2224a  naaic-events.ics
