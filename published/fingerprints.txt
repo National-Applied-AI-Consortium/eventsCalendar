@@ -38,6 +38,7 @@ b308c3433fdaf3ce96c5705a8cf84f1f5740582670aaed2f974d4564c7b3fc77  events/communi
 c6778c755598e28122747c2c580a6cff82623e60651f4e9e5c589110d2cec4ae  events/community-of-practice-ai-in-manufacturing.ics
 b1829292de9ab810421b9a59f66f9b875bd684ec21cad118ae760ce0fffce746  events/community-of-practice-building-a-collective-mentorship-framework-with-undergraduate-research-experiences.ics
 caa9faccf08caecfaaadda59d9bf6b8825db0bf59d0e5b4d898a887a633ba87b  events/community-of-practice-naaic-opportunities-for-high-school-educators.ics
+b6911fe18df8c9c91e9b159e32539898996f56a97f9060ef6699c7bba29bff96  events/community-of-practice-the-changing-landscape-of-ai-in-manufacturing.ics
 1536fd1b66ab80fa3d1cd8416089c3f0131ba4e2667bd631fc1bc6c9dc419250  events/community-of-practice-when-and-how-to-start-talking-to-students-about-ai.ics
 5f0ae0d3ecf539bd2e4686be6241d54d9ff2cc999e48e011b223d43be5005328  events/comptia-ai-essentials-and-ai-prompting-essentials-training-for-high-school-teachers.ics
 2213fc0059843770fd31ae1dc755abd2b4634d8eb0e796be96703afa732cf067  events/comptia-ai-fundamentals-for-high-school-and-college-faculty-jan2027-2.ics
@@ -128,6 +129,6 @@ bdd9c387916cde05187d1cfbfa79289c6e68b74e17fd385fbbeddddc1e1b1d8b  events/microso
 91ce8b74b54ba9b81db4088b37308092a75539d0ca9be77ee2d7dd9fde9e9a0a  events/strategies-for-teaching-ai-readiness-with-aiedu-fall-2026.ics
 c0bef3f0195518b2162c2476096aa79d3259aa0f441e9bd74660d84b98f86d52  events/strategies-for-teaching-ai-readiness-with-aiedu-spring-2027.ics
 9e001be724629150d4ab07ad1b6dbfc1bffe973d2554059f1b21802049faf0e9  events/teaching-ai-in-high-school-with-minecraft-education-featured-speaker-julie-manley-senior-education-product-manager-with-minecraft-education.ics
-3103271598c65a32d0de2e721ace376c8b48e95ce1c65a341c4af1996e84599e  events.json
+fccdd0449d4100d1ea79f1293f7d2a3af84c9f91cf16f49461c50e5736276f93  events.json
 c6f7680aab45a13a577adec23956a9be1c438a1af587f1dd619c339a318b84b5  index.html
-ce454289502fd956f614555ebbe74a4b856cd152ed24a0d38ae7edbd53d2224a  naaic-events.ics
+2040b335681108f05b78634058ac9a2d738c8b989536c918dda5a647809ccc84  naaic-events.ics
