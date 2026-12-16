@@ -2946,7 +2946,7 @@
   "title": "Community of Practice: The Changing Landscape of AI in Manufacturing",
   "page": "https://www.naaic.ai/events/community-of-practice-the-changing-landscape-of-ai-in-manufacturing",
   "date_text": "January 22, 2027",
-  "time_text": "1:00 to 2:00 PM ET",
+  "time_text": "1:00 PM ET",
   "all_dates": "",
   "all_day": false,
   "first_day": "2027-01-22",
@@ -2954,7 +2954,7 @@
   "start": "2027-01-22T13:00:00-05:00",
   "end": "2027-01-22T14:00:00-05:00",
   "time_zone": "America/New_York",
-  "end_assumed": false,
+  "end_assumed": true,
   "location": "Zoom",
   "link": "https://us06web.zoom.us/meeting/register/gKCnyzQQRFiE6ZP82Ic6NQ",
   "link_label": "Register",
@@ -2963,6 +2963,30 @@
    "College",
    "Community of Practice",
    "Faculty"
+  ]
+ },
+ {
+  "slug": "microsoft-certified-power-platform-fundamentals-pl-900-jan2027",
+  "title": "Training: Power Platform Fundamentals (PL-900) Exam Prep for Community College Faculty",
+  "page": "https://www.naaic.ai/events/microsoft-certified-power-platform-fundamentals-pl-900-jan2027",
+  "date_text": "January 29, 2027",
+  "time_text": "1:00 PM ET",
+  "all_dates": "",
+  "all_day": false,
+  "first_day": "2027-01-29",
+  "last_day": "2027-01-29",
+  "start": "2027-01-29T13:00:00-05:00",
+  "end": "2027-01-29T14:00:00-05:00",
+  "time_zone": "America/New_York",
+  "end_assumed": true,
+  "location": "Online",
+  "link": "https://forms.cloud.microsoft/r/mnZg2amU3g",
+  "link_label": "Apply",
+  "summary": "Join this two-part, train-the-trainer session for community college faculty. Explore Power Apps, Power Automate, and Power BI, prepare for the PL-900 certification exam, and receive a free exam voucher. Application required.",
+  "tags": [
+   "College",
+   "Microsoft",
+   "Training"
   ]
  },
  {
